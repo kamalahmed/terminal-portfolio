@@ -1,5 +1,8 @@
-*.apk
 secret.key
 secret.php
+release.json
+release.json.tmp
+*.apk
+.upload-*
 cache-*.txt
 rl/

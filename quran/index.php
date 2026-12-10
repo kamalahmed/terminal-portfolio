@@ -170,9 +170,8 @@ $js  = 'assets/site.js?v=' . filemtime(__DIR__ . '/assets/site.js');
       <?= tx('p', 'শব্দার্থ: গ্রিনটেক অ্যাপস ফাউন্ডেশন। অনুবাদ: মুহিউদ্দীন খান (বাংলা) ও সহীহ ইন্টারন্যাশনাল (ইংরেজি), তানজিলের মাধ্যমে। সবকিছু অ্যাপের ভেতরেই, তাই অফলাইনেও চলে।', 'Word meanings: Greentech Apps Foundation. Translations: Muhiuddin Khan (Bangla) and Saheeh International (English), via Tanzil. Everything is inside the app, so it works offline.', 'class="note"') ?>
     </div>
   </div>
-  <div class="gallery g-two">
+  <div class="gallery g-wide single">
     <?= shot('spread-tapword', 'wide', 'ফোল্ডের ভেতরের স্ক্রিনে একটি শব্দের অর্থ', 'One word’s meaning on the Fold’s inner screen', 'একটি শব্দে চাপ দিলে শুধু সেই শব্দের অর্থ।', 'Tap a word for just that word.') ?>
-    <?= shot('spread-dark', 'wide', 'অ্যাপের ডার্ক থিমে শব্দার্থের কার্ড, পাতা উষ্ণ মোডে', 'The meaning card in the app’s dark theme, with the page in Warm mode', 'ডার্ক থিমেও কার্ডটি পরিষ্কার পড়া যায়।', 'The card stays clear in the dark theme too.') ?>
   </div>
 </section>
 
@@ -255,8 +254,20 @@ $js  = 'assets/site.js?v=' . filemtime(__DIR__ . '/assets/site.js');
           <?= tx('li', 'নিচের <b>ডাউনলোড</b> বোতামে চাপ দিন। ফাইলটি ফোনের <b>Downloads</b>-এ জমা হবে।', 'Tap the <b>Download</b> button. The file is saved to your phone’s <b>Downloads</b>.') ?>
           <?= tx('li', 'নোটিফিকেশন বা <b>Files / My Files → Downloads</b> থেকে <b>' . e(basename($r['file'])) . '</b> ফাইলটি খুলুন।', 'Open <b>' . e(basename($r['file'])) . '</b> from the notification or from <b>Files / My Files → Downloads</b>.') ?>
           <?= tx('li', 'অ্যান্ড্রয়েড “অজানা অ্যাপ” ইনস্টলের অনুমতি চাইলে <b>Settings</b> চাপুন এবং যে অ্যাপ দিয়ে খুলছেন (যেমন Chrome বা My Files) তার জন্য <b>Allow from this source</b> চালু করুন।', 'If Android asks about installing unknown apps, tap <b>Settings</b> and turn on <b>Allow from this source</b> for the app you’re opening it with (such as Chrome or My Files).') ?>
-          <?= tx('li', 'ফিরে এসে <b>Install</b>, তারপর <b>Open</b> চাপুন। Play Protect সতর্ক করলে <b>More details → Install anyway</b> বেছে নিন।', 'Go back and tap <b>Install</b>, then <b>Open</b>. If Play Protect warns you, choose <b>More details → Install anyway</b>.') ?>
+          <?= tx('li', 'ফিরে এসে <b>Install</b>, তারপর <b>Open</b> চাপুন। এই সময় Google Play Protect একটি সতর্কবার্তা দেখাতে পারে — নিচের বাক্সটি দেখুন।', 'Go back and tap <b>Install</b>, then <b>Open</b>. Google Play Protect may show a warning at this point — see the box below.') ?>
         </ol>
+        <aside class="protect" id="play-protect">
+          <?= tx('h4', 'Play Protect-এর সতর্কবার্তা দেখলে ভয় পাবেন না', 'Seeing a Play Protect warning? Don’t worry') ?>
+          <?= tx('p', 'প্লে স্টোরের বাইরে থেকে নামানো যেকোনো অ্যাপেই গুগল এমন বার্তা দেখায় — যেমন <i>“harmful app”</i>, <i>“unsafe app blocked”</i> বা <i>“app not recognised / not scanned”</i>। এটা শুধুই গুগলের সাধারণ সতর্কতা, কারণ অ্যাপটি এখনো প্লে স্টোরে নেই। <b>অ্যাপটি সম্পূর্ণ নিরাপদ।</b> এতে ইন্টারনেটের অনুমতিই নেই, তাই এটি কোনো তথ্য পাঠাতে বা নিতে পারে না, আর পুরোপুরি অফলাইনে চলে।', 'Google shows messages like <i>“harmful app”</i>, <i>“unsafe app blocked”</i> or <i>“app not recognised / not scanned”</i> for almost any app installed from outside the Play Store. It is only Google’s generic warning, because this app isn’t on the Play Store yet. <b>The app is completely safe.</b> It has no internet permission at all, so it can’t send or receive any data, and it works fully offline.') ?>
+          <?= tx('p', 'যা করবেন:', 'What to do:', 'class="protect-sub"') ?>
+          <ol>
+            <?= tx('li', 'ডাউনলোডের সময় ব্রাউজার (যেমন Chrome) সতর্ক করলে <b>Download anyway</b> বা <b>Keep</b> চাপুন।', 'If your browser (such as Chrome) warns you while downloading, tap <b>Download anyway</b> or <b>Keep</b>.') ?>
+            <?= tx('li', 'ইনস্টলের সময় অ্যান্ড্রয়েড <b>Install unknown apps</b> চাইলে <b>Settings</b> চেপে আপনার ব্রাউজার বা ফাইল অ্যাপের জন্য <b>Allow from this source</b> চালু করুন, তারপর ফিরে আসুন।', 'When Android asks for <b>Install unknown apps</b>, tap <b>Settings</b>, turn on <b>Allow from this source</b> for your browser or file manager, then go back.') ?>
+            <?= tx('li', 'Play Protect-এর বার্তায় <b>More details</b> (বিস্তারিত) চাপুন।', 'On the Play Protect message, tap <b>More details</b>.') ?>
+            <?= tx('li', 'এরপর <b>Install anyway</b> (তবুও ইনস্টল করুন) চাপুন। এরপর <b>Open</b>।', 'Then tap <b>Install anyway</b>, and then <b>Open</b>.') ?>
+          </ol>
+          <?= tx('p', 'যদি “Send app for scanning?” জিজ্ঞেস করে, <b>Don’t send</b> চাপলেও কোনো ক্ষতি নেই।', 'If it asks “Send app for scanning?”, tapping <b>Don’t send</b> is fine.', 'class="note"') ?>
+        </aside>
         <?= tx('p', 'আগের বেটা ইনস্টল করা থাকলে নতুনটি তার উপরেই বসে যাবে; শেষ পড়া পৃষ্ঠা, বুকমার্ক ও সেটিংস থেকে যাবে।', 'If an earlier beta is installed, the new one installs over it; your last page, bookmarks and settings are kept.', 'class="note"') ?>
       </div>
     </div>

@@ -9,6 +9,7 @@ const HQ_POW_PREFIX  = '000'; // proof-of-work: sha256(nonce:counter) must start
 
 function hq_release(): array {
     $r = require __DIR__ . '/release.php';
+    if (!preg_match('/^hafezi-quran-v[0-9.]+-beta\.apk$/', (string)$r['file'])) $r['file'] = 'missing.apk';
     $path = __DIR__ . '/' . basename($r['file']);
     $r['path']  = $path;
     $r['exists'] = is_file($path);
