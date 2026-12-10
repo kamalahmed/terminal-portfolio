@@ -1,4 +1,5 @@
 *.apk
+secret.key
 secret.php
 cache-*.txt
 rl/

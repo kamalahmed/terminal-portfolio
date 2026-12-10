@@ -25,18 +25,19 @@ function hq_sha256_cached(string $path): string {
     return $v;
 }
 
-// The signing key lives only on the server. It is created on first use and never committed.
+// The signing key lives only on the server: created once on first use (exclusive create,
+// so parallel first requests agree), read as plain text so no opcode cache can keep a stale copy.
 function hq_secret(): string {
     static $k = null;
     if ($k !== null) return $k;
-    $f = __DIR__ . '/secret.php';
+    $f = __DIR__ . '/secret.key';
     if (!is_file($f)) {
-        $new = bin2hex(random_bytes(32));
-        @file_put_contents($f, "<?php\n// Server-side signing key for download links. Keep private; never commit.\nreturn '" . $new . "';\n", LOCK_EX);
-        @chmod($f, 0600);
+        $fh = @fopen($f, 'x');
+        if ($fh) { fwrite($fh, bin2hex(random_bytes(32))); fclose($fh); @chmod($f, 0600); }
+        else usleep(50000);
     }
-    $k = is_file($f) ? (string)(require $f) : '';
-    if (strlen($k) < 32) { http_response_code(503); exit; }
+    $k = trim((string)@file_get_contents($f));
+    if (strlen($k) < 64) { http_response_code(503); exit; }
     return $k;
 }
 
