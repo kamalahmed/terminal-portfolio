@@ -25,8 +25,17 @@ $want = hq_sign('t|' . $p[0] . '|' . $p[1] . '|' . $sid . '|' . hash('sha256', $
 if (!hash_equals($want, $p[2])) hq_deny(403, 'token');
 if (!hq_rate_ok('dl', 10, 600)) hq_deny(429, 'rate');
 
+// Latest release from GitHub (cached); the APK on this server is the fallback.
+$gh = hq_github_release();
+if ($gh) {
+    hq_no_cache();
+    header('Referrer-Policy: no-referrer');
+    header('Location: ' . $gh['apk_url'], true, 302);
+    exit;
+}
+
 $r = hq_release();
-if (!$r['exists']) hq_deny(404, 'missing');
+if (!$r['exists'] || !hq_version_ok((string)$r['version'])) hq_deny(404, 'missing');
 
 hq_no_cache();
 header('Content-Type: application/vnd.android.package-archive');

@@ -6,3 +6,4 @@ release.json.tmp
 .upload-*
 cache-*.txt
 rl/
+cache-*

@@ -2,7 +2,7 @@
 define('HQ', 1);
 require __DIR__ . '/private/lib.php';
 require __DIR__ . '/private/view.php';
-$r = hq_release();
+$r = hq_current_release();
 $ver = $r['version'];
 $mb = number_format($r['bytes'] / 1048576, 1);
 $date = DateTime::createFromFormat('Y-m-d', $r['date']);
@@ -331,7 +331,7 @@ $js  = 'assets/site.js?v=' . filemtime(__DIR__ . '/assets/site.js');
         <div><?= tx('dt', 'প্রয়োজন', 'Requires') ?><?= tx('dd', 'অ্যান্ড্রয়েড ' . bn_digits($r['min_android']) . ' বা নতুন', 'Android ' . e($r['min_android']) . ' or newer') ?></div>
         <div><?= tx('dt', 'প্রকাশ', 'Released') ?><?= tx('dd', $dateBn, $dateEn) ?></div>
       </dl>
-      <?php if ($r['exists']): ?>
+      <?php if ($r['available']): ?>
       <button class="button big" type="button" id="dl-btn"><span class="dl-label" data-en="Download the APK">APK ডাউনলোড করুন</span><span aria-hidden="true">&nbsp;↓</span></button>
       <?php else: ?>
       <button class="button big" type="button" disabled><?= tx('span', 'শীঘ্রই ডাউনলোড করা যাবে', 'Download available soon') ?></button>
@@ -340,6 +340,7 @@ $js  = 'assets/site.js?v=' . filemtime(__DIR__ . '/assets/site.js');
       <noscript><p class="dl-status show">ডাউনলোড করতে ব্রাউজারে জাভাস্ক্রিপ্ট চালু করুন। · Please turn on JavaScript to download.</p></noscript>
       <?= tx('p', 'সরাসরি এই সাইট থেকে, বিনামূল্যে। অ্যাকাউন্ট, বিজ্ঞাপন বা অ্যানালিটিক্স নেই। কুরআন পড়তে ইন্টারনেট লাগে না; নতুন সংস্করণ এলে অ্যাপ নিজেই জানায়।', 'Directly from this site, free. No account, ads or analytics. You don’t need the internet to read the Quran; the app lets you know when a new version is out.', 'class="note"') ?>
       <details class="sha"><?= tx('summary', 'ফাইল যাচাই (SHA-256)', 'Verify the file (SHA-256)') ?><code><?= e($r['sha256']) ?></code></details>
+      <p class="releases-link"><?= tx('a', 'সব রিলিজ GitHub-এ', 'All releases on GitHub', 'href="https://github.com/' . HQ_GH_REPO . '/releases" target="_blank" rel="noopener"') ?><span aria-hidden="true"> ↗</span></p>
     </div>
   </div>
 </section>

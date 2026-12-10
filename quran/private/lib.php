@@ -138,3 +138,123 @@ function hq_deny(int $code, string $why): void {
     }
     exit;
 }
+
+// ---------------------------------------------------------------------------
+// Latest release on GitHub (public repo kamalahmed/hafezi-quran-releases).
+// The download endpoint redirects there; the page takes version, date, size and
+// SHA-256 from the release's update.json. Cached on the server for ~10 minutes.
+// ---------------------------------------------------------------------------
+const HQ_GH_REPO     = 'kamalahmed/hafezi-quran-releases';
+const HQ_GH_TTL      = 600;  // seconds a successful lookup is reused
+const HQ_GH_FAIL_TTL = 120;  // seconds before retrying after a failed lookup
+const HQ_GH_TIMEOUT  = 5;    // seconds per HTTP request
+
+// Small HTTPS GET with a timeout. Returns [status, body] or [0, ''].
+function hq_http_get(string $url): array {
+    if (function_exists('curl_init')) {
+        $ch = curl_init($url);
+        curl_setopt_array($ch, [
+            CURLOPT_RETURNTRANSFER => true, CURLOPT_FOLLOWLOCATION => true, CURLOPT_MAXREDIRS => 3,
+            CURLOPT_CONNECTTIMEOUT => 3, CURLOPT_TIMEOUT => HQ_GH_TIMEOUT,
+            CURLOPT_USERAGENT => 'kamalahmed.me-quran-site',
+            CURLOPT_HTTPHEADER => ['Accept: application/vnd.github+json'],
+            CURLOPT_PROTOCOLS => CURLPROTO_HTTPS, CURLOPT_REDIR_PROTOCOLS => CURLPROTO_HTTPS,
+        ]);
+        $body = curl_exec($ch);
+        $code = (int)curl_getinfo($ch, CURLINFO_RESPONSE_CODE);
+        curl_close($ch);
+        return [$code, is_string($body) ? $body : ''];
+    }
+    $ctx = stream_context_create(['http' => ['timeout' => HQ_GH_TIMEOUT, 'user_agent' => 'kamalahmed.me-quran-site', 'header' => "Accept: application/vnd.github+json\r\n", 'ignore_errors' => true]]);
+    $body = @file_get_contents($url, false, $ctx);
+    $code = 0;
+    foreach ($http_response_header ?? [] as $h) if (preg_match('~^HTTP/\S+\s+(\d{3})~', $h, $m)) $code = (int)$m[1];
+    return [$code, is_string($body) ? $body : ''];
+}
+
+function hq_version_ok(string $v): bool {
+    return (bool)preg_match('/^\d+\.\d+\.\d+$/', $v) && version_compare($v, '1.0.0', '<');
+}
+
+// Asks GitHub for the latest release and its update.json. Returns the release data or null.
+function hq_github_fetch(): ?array {
+    [$code, $body] = hq_http_get('https://api.github.com/repos/' . HQ_GH_REPO . '/releases/latest');
+    if ($code !== 200) return null;
+    $rel = json_decode($body, true);
+    if (!is_array($rel) || !empty($rel['draft'])) return null;
+    $tag = (string)($rel['tag_name'] ?? '');
+    $ver = ltrim($tag, 'vV');
+    if (!hq_version_ok($ver)) return null;
+
+    $apk = null; $upd = null;
+    foreach ((array)($rel['assets'] ?? []) as $a) {
+        if (!is_array($a) || ($a['state'] ?? '') !== 'uploaded') continue;
+        $name = (string)($a['name'] ?? '');
+        if ($name === 'hafezi-quran-v' . $ver . '-beta.apk') $apk = $a;
+        if ($name === 'update.json') $upd = $a;
+    }
+    if (!$apk) return null;
+    $apkUrl = (string)($apk['browser_download_url'] ?? '');
+    if (!hq_github_asset_ok($apkUrl, $ver)) return null;
+
+    $sha = ''; $size = (int)($apk['size'] ?? 0);
+    if (preg_match('/^sha256:([a-f0-9]{64})$/', (string)($apk['digest'] ?? ''), $m)) $sha = $m[1];
+
+    // update.json is the source of truth for what the page shows, when it agrees with the release.
+    if ($upd && !empty($upd['browser_download_url'])) {
+        [$uc, $ub] = hq_http_get((string)$upd['browser_download_url']);
+        $u = $uc === 200 ? json_decode($ub, true) : null;
+        if (is_array($u) && (string)($u['versionName'] ?? '') === $ver) {
+            if (preg_match('/^[a-f0-9]{64}$/', strtolower((string)($u['sha256'] ?? '')))) $sha = strtolower((string)$u['sha256']);
+            if ((int)($u['size'] ?? 0) > 0) $size = (int)$u['size'];
+            if (isset($u['apk']) && hq_github_asset_ok((string)$u['apk'], $ver)) $apkUrl = (string)$u['apk'];
+        }
+    }
+    if ($sha === '') return null;
+
+    // update.json has no date, so the release date is when it was published on GitHub (Dubai time).
+    try { $d = new DateTime((string)($rel['published_at'] ?? 'now')); } catch (Exception $e) { $d = new DateTime('now'); }
+    $date = $d->setTimezone(new DateTimeZone('Asia/Dubai'))->format('Y-m-d');
+    return ['version' => $ver, 'file' => basename($apkUrl), 'date' => $date, 'bytes' => $size, 'sha256' => $sha, 'apk_url' => $apkUrl];
+}
+
+// Only an APK asset of this repo and this version may be redirected to (no open redirect).
+function hq_github_asset_ok(string $url, string $ver): bool {
+    $want = 'https://github.com/' . HQ_GH_REPO . '/releases/download/';
+    return (bool)preg_match('~^' . preg_quote($want, '~') . 'v?' . preg_quote($ver, '~') . '/hafezi-quran-v' . preg_quote($ver, '~') . '-beta\.apk$~', $url);
+}
+
+// Cached GitHub release, or null when GitHub can't be reached and nothing is cached.
+function hq_github_release(): ?array {
+    static $memo = false;
+    if ($memo !== false) return $memo;
+    $f = __DIR__ . '/cache-gh-release.json';
+    $c = is_file($f) ? json_decode((string)@file_get_contents($f), true) : null;
+    $c = is_array($c) ? $c : [];
+    $last = isset($c['data']) && is_array($c['data']) ? $c['data'] : null;
+    $age = time() - (int)($c['checked'] ?? 0);
+    $ttl = !empty($c['ok']) ? HQ_GH_TTL : HQ_GH_FAIL_TTL;
+    if ($age >= 0 && $age < $ttl) return $memo = $last;
+
+    $fresh = hq_github_fetch();
+    $new = ['checked' => time(), 'ok' => $fresh !== null, 'data' => $fresh ?? $last];
+    $tmp = $f . '.' . getmypid() . '.tmp';
+    if (@file_put_contents($tmp, json_encode($new), LOCK_EX) !== false) @rename($tmp, $f);
+    return $memo = $new['data'];
+}
+
+// What the page shows and what the download serves: GitHub's latest release when known,
+// otherwise the APK stored on this server (written by tools/publish_apk.sh).
+function hq_current_release(): array {
+    $local = hq_release();
+    $localOk = $local['exists'] && hq_version_ok((string)$local['version']);
+    $gh = hq_github_release();
+    if ($gh) {
+        return ['source' => 'github', 'version' => $gh['version'], 'file' => $gh['file'], 'date' => $gh['date'],
+                'bytes' => (int)$gh['bytes'], 'sha256' => $gh['sha256'], 'apk_url' => $gh['apk_url'],
+                'min_android' => $local['min_android'], 'available' => true];
+    }
+    return ['source' => 'local', 'version' => $local['version'], 'file' => $local['file'], 'date' => $local['date'],
+            'bytes' => (int)$local['bytes'], 'sha256' => $local['sha256'], 'apk_url' => '',
+            'min_android' => $local['min_android'], 'available' => $localOk, 'path' => $local['path']];
+}

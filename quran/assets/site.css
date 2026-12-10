@@ -262,3 +262,8 @@ dialog#viewer .close{position:absolute;top:-14px;right:-10px;width:44px;height:4
 @media(max-width:380px){.protect{padding:16px 12px}}
 /* the dialog can't query its own width, so its padding uses the viewport: at 320px the narrow protect box leaves it ~212px wide */
 @media(max-width:340px){.pp-dialog{padding:20px 12px 16px}}
+
+/* "All releases on GitHub" under the download card */
+.releases-link{margin:14px 0 0;font-size:14.5px;text-align:center;color:var(--ink-2)}
+.releases-link a{display:inline-flex;align-items:center;min-height:36px;color:var(--forest);font-weight:600;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.releases-link a:hover{color:var(--ink)}
