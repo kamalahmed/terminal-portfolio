@@ -22,12 +22,12 @@ $js  = 'assets/site.js?v=' . filemtime(__DIR__ . '/assets/site.js');
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>try{if(localStorage.getItem('hq-lang')==='en'){document.documentElement.className='pending-en'}}catch(e){}</script>
 <title>নূরানী হাফেজী কুরআন — ছাপা মুসহাফের পাতা, আপনার অ্যান্ড্রয়েডে</title>
-<meta name="description" content="১৫ লাইনের নূরানী হাফেজী কুরআন শরীফ, ঠিক ছাপা কপির মতো পাতায় পাতায়। শব্দে শব্দে অর্থ, বইয়ের মতো পাতা উল্টানো, রাতের মোড, আর পুরোপুরি অফলাইন। কামাল আহমেদের অ্যান্ড্রয়েড অ্যাপ।">
+<meta name="description" content="১৫ লাইনের নূরানী হাফেজী কুরআন শরীফ, ঠিক ছাপা কপির মতো পাতায় পাতায়। শব্দে শব্দে অর্থ, বইয়ের মতো পাতা উল্টানো, রাতের মোড, আর কুরআন পড়া পুরোপুরি অফলাইন। কামাল আহমেদের অ্যান্ড্রয়েড অ্যাপ।">
 <meta name="theme-color" content="#0f5e52">
 <link rel="canonical" href="https://kamalahmed.me/quran/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="নূরানী হাফেজী কুরআন — Hafezi Quran">
-<meta property="og:description" content="১৫ লাইনের হাফেজী কুরআন, ছাপা কপির মতো। শব্দে শব্দে অর্থসহ, পুরোপুরি অফলাইন।">
+<meta property="og:description" content="১৫ লাইনের হাফেজী কুরআন, ছাপা কপির মতো। শব্দে শব্দে অর্থসহ; কুরআন পড়া পুরোপুরি অফলাইন।">
 <meta property="og:image" content="https://kamalahmed.me/quran/assets/og.jpg">
 <meta property="og:url" content="https://kamalahmed.me/quran/">
 <meta property="og:locale" content="bn_BD">
@@ -79,7 +79,7 @@ $js  = 'assets/site.js?v=' . filemtime(__DIR__ . '/assets/site.js');
 <section class="section" id="start">
   <div class="intro">
     <div><?= tx('p', 'শুরু করা খুব সহজ', 'Getting started is easy', 'class="eyebrow"') ?><?= tx('h2', 'তিন ধাপে<br>পড়া শুরু।', 'Reading in<br>three steps.') ?></div>
-    <?= tx('p', 'কোনো অ্যাকাউন্ট নেই, সাইন-ইন নেই, বিজ্ঞাপন নেই। একবার ইনস্টল করলেই পুরো কুরআন শরীফ আপনার ফোনে — ইন্টারনেট ছাড়াই।', 'No account, no sign-in, no ads. Install it once and the whole Quran is on your phone — no internet needed.') ?>
+    <?= tx('p', 'কোনো অ্যাকাউন্ট নেই, সাইন-ইন নেই, বিজ্ঞাপন নেই। একবার ইনস্টল করলেই পুরো কুরআন শরীফ আপনার ফোনে — ইন্টারনেট ছাড়াই পড়া যায়।', 'No account, no sign-in, no ads. Install it once and you can read the whole Quran on your phone without the internet.') ?>
   </div>
   <ol class="steps">
     <li class="step"><span class="num">১</span><?= tx('h3', 'ডাউনলোড করুন', 'Download') ?><?= tx('p', 'নিচের বোতাম থেকে APK ফাইলটি নামিয়ে নিন। মাত্র ' . bn_digits($mb) . ' MB।', 'Get the APK file with the button below. Just ' . $mb . ' MB.') ?></li>
@@ -98,7 +98,7 @@ $js  = 'assets/site.js?v=' . filemtime(__DIR__ . '/assets/site.js');
     <ul class="checks">
       <?= tx('li', '<b>ছাপা কপির লাইন ভাঙন।</b> প্রতিটি লাইনে ঠিক ছাপা লাইনের শব্দগুলোই থাকে, কখনো পরের লাইনে গড়িয়ে যায় না।', '<b>The printed line breaks.</b> Each line holds exactly the words of the printed line and never wraps.') ?>
       <?= tx('li', '<b>একই পৃষ্ঠা নম্বর।</b> পৃষ্ঠা ২ থেকে ৬১১ — ছাপা কুরআনের সাথে মিলিয়ে হিফজ ও দাওর করুন।', '<b>The same page numbers.</b> Pages 2 to 611, so you can memorise and revise alongside the printed copy.') ?>
-      <?= tx('li', '<b>পুরোপুরি অফলাইন।</b> অ্যাপটি ইন্টারনেটের অনুমতিই চায় না। কোনো তথ্য ফোনের বাইরে যায় না।', '<b>Fully offline.</b> The app doesn’t even ask for internet access. Nothing leaves your phone.') ?>
+      <?= tx('li', '<b>কুরআন পড়তে অফলাইনেই চলে।</b> পুরো কুরআন শরীফ, শব্দার্থ আর অনুবাদ অ্যাপের ভেতরেই। ইন্টারনেট শুধু নতুন সংস্করণ খুঁজতে ব্যবহার হয়, আর সেটি সেটিংস থেকে বন্ধ করা যায়। কোনো অ্যানালিটিক্স নেই।', '<b>The Quran itself works fully offline.</b> The whole Quran, the word meanings and the translations are inside the app. The internet is used only to check for new versions, and you can switch that off in settings. No analytics.') ?>
       <?= tx('li', '<b>সৌন্দর্য শুধু চারপাশে।</b> ছায়া, আলো, পাতা উল্টানো — এসব শুধু সাজসজ্জা; কুরআনের লেখায় কেউ হাত দেয় না।', '<b>Beauty only around the text.</b> Shadows, light and page turns are only decoration; the Quran text itself is never touched.') ?>
     </ul>
   </div>
@@ -170,8 +170,15 @@ $js  = 'assets/site.js?v=' . filemtime(__DIR__ . '/assets/site.js');
       <?= tx('p', 'শব্দার্থ: গ্রিনটেক অ্যাপস ফাউন্ডেশন। অনুবাদ: মুহিউদ্দীন খান (বাংলা) ও সহীহ ইন্টারন্যাশনাল (ইংরেজি), তানজিলের মাধ্যমে। সবকিছু অ্যাপের ভেতরেই, তাই অফলাইনেও চলে।', 'Word meanings: Greentech Apps Foundation. Translations: Muhiuddin Khan (Bangla) and Saheeh International (English), via Tanzil. Everything is inside the app, so it works offline.', 'class="note"') ?>
     </div>
   </div>
-  <div class="gallery g-wide single">
-    <?= shot('spread-tapword', 'wide', 'ফোল্ডের ভেতরের স্ক্রিনে একটি শব্দের অর্থ', 'One word’s meaning on the Fold’s inner screen', 'একটি শব্দে চাপ দিলে শুধু সেই শব্দের অর্থ।', 'Tap a word for just that word.') ?>
+  <div class="gallery g-two">
+    <?= shot('spread-tapword-night', 'wide', 'ফোল্ডের ভেতরের স্ক্রিনে একটি শব্দের অর্থ', 'One word’s meaning on the Fold’s inner screen', 'একটি শব্দে চাপ দিলে শুধু সেই শব্দের অর্থ।', 'Tap a word for just that word.') ?>
+    <?= shot('spread-night-card', 'wide', 'নাইট মোডের গাঢ় পাতার পাশে গাঢ় শব্দার্থের কার্ড', 'A dark meaning card beside a dark Night-mode page', '<b>সংস্করণ ০.৫:</b> কার্ডটি পড়ার থিমের সাথে মেলে — লাইট ও উষ্ণে হালকা, ডার্ক ও নাইটে গাঢ়।', '<b>Version 0.5:</b> the card matches the reading theme — light in Light and Warm, dark in Dark and Night.') ?>
+  </div>
+  <div class="rail themes">
+    <?= shot('cover-theme-light', 'phone', 'লাইট মোডে হালকা শব্দার্থের কার্ড', 'A light meaning card in Light mode', 'লাইট — হালকা কার্ড', 'Light — light card') ?>
+    <?= shot('cover-theme-warm', 'phone', 'উষ্ণ মোডে হালকা শব্দার্থের কার্ড', 'A light meaning card in Warm mode', 'উষ্ণ (Warm) — হালকা কার্ড', 'Warm — light card') ?>
+    <?= shot('cover-theme-dark', 'phone', 'ডার্ক মোডে গাঢ় শব্দার্থের কার্ড', 'A dark meaning card in Dark mode', 'ডার্ক — গাঢ় কার্ড', 'Dark — dark card') ?>
+    <?= shot('cover-theme-night', 'phone', 'নাইট মোডে গাঢ় শব্দার্থের কার্ড', 'A dark meaning card in Night mode', 'নাইট — গাঢ় কার্ড', 'Night — dark card') ?>
   </div>
 </section>
 
@@ -225,6 +232,21 @@ $js  = 'assets/site.js?v=' . filemtime(__DIR__ . '/assets/site.js');
   </div>
 </section>
 
+<section class="section" id="updates">
+  <div class="intro">
+    <div><?= tx('p', 'সংস্করণ ০.৫-এ নতুন', 'New in version 0.5', 'class="eyebrow new"') ?><?= tx('h2', 'নতুন সংস্করণ এলে<br>অ্যাপই জানাবে।', 'When there’s a new version,<br>the app tells you.') ?></div>
+    <?= tx('p', 'অ্যাপ দিনে একবার, খোলার সময়, নতুন সংস্করণ আছে কি না দেখে নেয়। থাকলে হোম স্ক্রিনে একটি ছোট বার্তা আসে — <b>Update</b> চাপলেই ডাউনলোড হয়, আর ইনস্টলের আগে SHA-256 যাচাই করে দেখে ফাইলটি ঠিক আছে কি না। আপনার বুকমার্ক ও সেটিংস যেমন ছিল তেমনই থাকে।', 'Once a day, when you open it, the app checks whether a new version is available. If there is one, a small message appears on the home screen — tap <b>Update</b> to download it, and before installing, the app checks the file with SHA-256 to make sure it’s the right one. Your bookmarks and settings stay as they were.') ?>
+  </div>
+  <div class="gallery g-single-phone">
+    <?= shot('cover-update-settings', 'phone', 'সেটিংসে Updates অংশ: Automatic update check ও Check for updates now', 'The Updates section in Settings: Automatic update check and Check for updates now', 'Settings → Updates: নিজে থেকে খোঁজা চালু বা বন্ধ, আর এখনই খোঁজার বোতাম।', 'Settings → Updates: switch automatic checks on or off, and check right now.') ?>
+  </div>
+  <ul class="tips">
+    <?= tx('li', '<b>Automatic update check:</b> শুরুতে চালু থাকে, চাইলে বন্ধ করুন।', '<b>Automatic update check:</b> on by default; turn it off whenever you like.') ?>
+    <?= tx('li', '<b>Check for updates now:</b> নিজে যেকোনো সময় খুঁজে দেখুন।', '<b>Check for updates now:</b> look for a new version yourself at any time.') ?>
+    <?= tx('li', 'ইন্টারনেট শুধু এই আপডেট খোঁজা ও নামানোর কাজেই লাগে।', 'The internet is used only for checking and downloading updates.') ?>
+  </ul>
+</section>
+
 <section class="section" id="guide">
   <div class="intro">
     <div><?= tx('p', 'ব্যবহারবিধি', 'Guide', 'class="eyebrow"') ?><?= tx('h2', 'কোনটা<br>কোথায়?', 'Where<br>is what?') ?></div>
@@ -258,7 +280,7 @@ $js  = 'assets/site.js?v=' . filemtime(__DIR__ . '/assets/site.js');
         </ol>
         <aside class="protect" id="play-protect">
           <?= tx('h4', 'Play Protect-এর সতর্কবার্তা দেখলে ভয় পাবেন না', 'Seeing a Play Protect warning? Don’t worry') ?>
-          <?= tx('p', 'প্লে স্টোরের বাইরে থেকে নামানো যেকোনো অ্যাপেই গুগল এমন বার্তা দেখায় — যেমন <i>“harmful app”</i>, <i>“unsafe app blocked”</i> বা <i>“app not recognised / not scanned”</i>। এটা শুধুই গুগলের সাধারণ সতর্কতা, কারণ অ্যাপটি এখনো প্লে স্টোরে নেই। <b>অ্যাপটি সম্পূর্ণ নিরাপদ।</b> এতে ইন্টারনেটের অনুমতিই নেই, তাই এটি কোনো তথ্য পাঠাতে বা নিতে পারে না, আর পুরোপুরি অফলাইনে চলে।', 'Google shows messages like <i>“harmful app”</i>, <i>“unsafe app blocked”</i> or <i>“app not recognised / not scanned”</i> for almost any app installed from outside the Play Store. It is only Google’s generic warning, because this app isn’t on the Play Store yet. <b>The app is completely safe.</b> It has no internet permission at all, so it can’t send or receive any data, and it works fully offline.') ?>
+          <?= tx('p', 'প্লে স্টোরের বাইরে থেকে নামানো যেকোনো অ্যাপেই গুগল এমন বার্তা দেখায় — যেমন <i>“harmful app”</i>, <i>“unsafe app blocked”</i> বা <i>“app not recognised / not scanned”</i>। এটা শুধুই গুগলের সাধারণ সতর্কতা, কারণ অ্যাপটি এখনো প্লে স্টোরে নেই। <b>অ্যাপটি সম্পূর্ণ নিরাপদ।</b> কুরআন পড়া পুরোপুরি অফলাইনেই চলে; ইন্টারনেট কেবল নতুন সংস্করণ খুঁজে দেখতে ব্যবহার হয়, আর চাইলে সেটি বন্ধ করতে পারেন। অ্যাপে কোনো বিজ্ঞাপন বা অ্যানালিটিক্স নেই।', 'Google shows messages like <i>“harmful app”</i>, <i>“unsafe app blocked”</i> or <i>“app not recognised / not scanned”</i> for almost any app installed from outside the Play Store. It is only Google’s generic warning, because this app isn’t on the Play Store yet. <b>The app is completely safe.</b> Reading the Quran works fully offline; the internet is used only to check for new versions, and you can switch that off. There are no ads or analytics.') ?>
           <?= tx('p', 'যা করবেন:', 'What to do:', 'class="protect-sub"') ?>
           <ol>
             <?= tx('li', 'ডাউনলোডের সময় ব্রাউজার (যেমন Chrome) সতর্ক করলে <b>Download anyway</b> বা <b>Keep</b> চাপুন।', 'If your browser (such as Chrome) warns you while downloading, tap <b>Download anyway</b> or <b>Keep</b>.') ?>
@@ -289,7 +311,7 @@ $js  = 'assets/site.js?v=' . filemtime(__DIR__ . '/assets/site.js');
       <?php endif; ?>
       <p class="dl-status" id="dl-status" role="status" aria-live="polite"></p>
       <noscript><p class="dl-status show">ডাউনলোড করতে ব্রাউজারে জাভাস্ক্রিপ্ট চালু করুন। · Please turn on JavaScript to download.</p></noscript>
-      <?= tx('p', 'সরাসরি এই সাইট থেকে, বিনামূল্যে। অ্যাকাউন্ট বা বিজ্ঞাপন নেই। ইন্টারনেটের অনুমতি নেই, তাই অ্যাপ কোনো তথ্য পাঠায় না।', 'Directly from this site, free. No account and no ads. The app has no internet permission, so it sends nothing anywhere.', 'class="note"') ?>
+      <?= tx('p', 'সরাসরি এই সাইট থেকে, বিনামূল্যে। অ্যাকাউন্ট, বিজ্ঞাপন বা অ্যানালিটিক্স নেই। কুরআন পড়তে ইন্টারনেট লাগে না; নতুন সংস্করণ এলে অ্যাপ নিজেই জানায়।', 'Directly from this site, free. No account, ads or analytics. You don’t need the internet to read the Quran; the app lets you know when a new version is out.', 'class="note"') ?>
       <details class="sha"><?= tx('summary', 'ফাইল যাচাই (SHA-256)', 'Verify the file (SHA-256)') ?><code><?= e($r['sha256']) ?></code></details>
     </div>
   </div>
@@ -299,11 +321,11 @@ $js  = 'assets/site.js?v=' . filemtime(__DIR__ . '/assets/site.js');
   <div class="intro">
     <div><?= tx('p', 'প্রশ্নোত্তর', 'Questions', 'class="eyebrow"') ?><?= tx('h2', 'যা জানতে<br>চাইতে পারেন।', 'Things you<br>might ask.') ?></div>
     <div class="faq">
-      <details><?= tx('summary', 'ইন্টারনেট লাগবে?', 'Do I need the internet?') ?><?= tx('p', 'না। ডাউনলোডের পর অ্যাপটি পুরোপুরি অফলাইনে চলে — শব্দার্থ আর অনুবাদও। অ্যাপটি ইন্টারনেটের অনুমতিই চায় না।', 'No. After downloading, the app works completely offline — meanings and translations included. It doesn’t even ask for internet access.') ?></details>
+      <details><?= tx('summary', 'ইন্টারনেট লাগবে?', 'Do I need the internet?') ?><?= tx('p', 'কুরআন পড়তে নয়। পুরো কুরআন শরীফ, শব্দার্থ আর অনুবাদ অ্যাপের ভেতরেই, তাই ইন্টারনেট ছাড়াই সব পড়া যায়। ইন্টারনেট শুধু নতুন সংস্করণ খুঁজতে লাগে: অ্যাপ দিনে একবার দেখে নেয়, আর নতুন কিছু থাকলে জানায়। <b>Settings → Updates → Automatic update check</b> বন্ধ করলে অ্যাপ আর ইন্টারনেট ব্যবহার করে না।', 'Not to read the Quran. The whole Quran, the word meanings and the translations are inside the app, so everything works without the internet. The internet is only used to check for new versions: once a day the app looks, and tells you if there is one. Turn off <b>Settings → Updates → Automatic update check</b> and the app doesn’t use the internet at all.') ?></details>
       <details><?= tx('summary', 'শুধু ফোল্ড ফোনে চলে?', 'Is it only for foldables?') ?><?= tx('p', 'না। অ্যান্ড্রয়েড ৮.০ বা নতুন যেকোনো ফোন ও ট্যাবলেটে চলে। ফোল্ড ও ট্যাবলেটে দুই পাতা, সাধারণ ফোনে এক পাতা দেখায়।', 'No. It runs on any phone or tablet with Android 8.0 or newer. Foldables and tablets show two pages; ordinary phones show one.') ?></details>
       <details><?= tx('summary', 'আইফোনে পাওয়া যাবে?', 'Is there an iPhone version?') ?><?= tx('p', 'আপাতত শুধু অ্যান্ড্রয়েডের জন্য।', 'For now it’s Android only.') ?></details>
       <details><?= tx('summary', 'গুগল প্লে স্টোরে নেই কেন?', 'Why isn’t it on Google Play?') ?><?= tx('p', 'অ্যাপটি এখনো বেটা পরীক্ষায় আছে, তাই আপাতত শুধু এই সাইট থেকে দেওয়া হচ্ছে।', 'The app is still in beta testing, so for now it’s offered only from this site.') ?></details>
-      <details><?= tx('summary', 'নতুন সংস্করণ এলে কী করব?', 'What do I do when a new version comes out?') ?><?= tx('p', 'এই পাতা থেকে নতুন APK নামিয়ে ইনস্টল করুন। পুরোনোটা মুছতে হবে না; আপনার বুকমার্ক ও সেটিংস থেকে যাবে।', 'Download the new APK from this page and install it. No need to uninstall the old one; your bookmarks and settings are kept.') ?></details>
+      <details><?= tx('summary', 'নতুন সংস্করণ এলে কী করব?', 'What do I do when a new version comes out?') ?><?= tx('p', 'নতুন সংস্করণ এলে অ্যাপ নিজেই হোম স্ক্রিনে জানাবে — <b>Update</b> চাপলেই ডাউনলোড ও ইনস্টল হয়ে যাবে। চাইলে এই পাতা থেকেও নতুন APK নামিয়ে ইনস্টল করতে পারেন। পুরোনোটা মুছতে হবে না; আপনার বুকমার্ক ও সেটিংস থেকে যাবে।', 'When a new version is out, the app tells you on its home screen — tap <b>Update</b> and it downloads and installs it for you. You can also download the new APK from this page. No need to uninstall the old one; your bookmarks and settings are kept.') ?></details>
       <details><?= tx('summary', 'ভুল চোখে পড়লে?', 'What if I spot a mistake?') ?><?= tx('p', 'অনুগ্রহ করে পৃষ্ঠা ও লাইন নম্বরসহ ইমেইল করুন: <a href="mailto:kamalacca@gmail.com">kamalacca@gmail.com</a>। সম্ভব হলে স্ক্রিনশট দিন।', 'Please email the page and line number to <a href="mailto:kamalacca@gmail.com">kamalacca@gmail.com</a>, with a screenshot if you can.') ?></details>
     </div>
   </div>

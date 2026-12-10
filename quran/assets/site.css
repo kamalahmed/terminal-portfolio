@@ -225,3 +225,7 @@ dialog#viewer .close{position:absolute;top:-14px;right:-10px;width:44px;height:4
 @media(max-width:520px){.protect{padding:16px 16px}}
 @media(max-width:1000px){.rail,.rail.four{margin-inline:0;padding-inline:0;scroll-padding-inline:0}}
 @media(max-width:860px){.device.phone{left:18px;bottom:-30px}.stage{margin-bottom:34px}}
+.g-single-phone{grid-template-columns:minmax(0,330px);justify-content:center}
+.rail.themes{grid-template-columns:repeat(4,minmax(0,1fr))}
+#meanings .gallery + .rail{margin-top:34px}
+@media(max-width:1000px){.rail.themes{grid-template-columns:none;grid-auto-columns:min(44%,250px)}}
