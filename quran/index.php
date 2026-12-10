@@ -279,16 +279,43 @@ $js  = 'assets/site.js?v=' . filemtime(__DIR__ . '/assets/site.js');
           <?= tx('li', 'ফিরে এসে <b>Install</b>, তারপর <b>Open</b> চাপুন। এই সময় Google Play Protect একটি সতর্কবার্তা দেখাতে পারে — নিচের বাক্সটি দেখুন।', 'Go back and tap <b>Install</b>, then <b>Open</b>. Google Play Protect may show a warning at this point — see the box below.') ?>
         </ol>
         <aside class="protect" id="play-protect">
-          <?= tx('h4', 'Play Protect-এর সতর্কবার্তা দেখলে ভয় পাবেন না', 'Seeing a Play Protect warning? Don’t worry') ?>
-          <?= tx('p', 'প্লে স্টোরের বাইরে থেকে নামানো যেকোনো অ্যাপেই গুগল এমন বার্তা দেখায় — যেমন <i>“harmful app”</i>, <i>“unsafe app blocked”</i> বা <i>“app not recognised / not scanned”</i>। এটা শুধুই গুগলের সাধারণ সতর্কতা, কারণ অ্যাপটি এখনো প্লে স্টোরে নেই। <b>অ্যাপটি সম্পূর্ণ নিরাপদ।</b> কুরআন পড়া পুরোপুরি অফলাইনেই চলে; ইন্টারনেট কেবল নতুন সংস্করণ খুঁজে দেখতে ব্যবহার হয়, আর চাইলে সেটি বন্ধ করতে পারেন। অ্যাপে কোনো বিজ্ঞাপন বা অ্যানালিটিক্স নেই।', 'Google shows messages like <i>“harmful app”</i>, <i>“unsafe app blocked”</i> or <i>“app not recognised / not scanned”</i> for almost any app installed from outside the Play Store. It is only Google’s generic warning, because this app isn’t on the Play Store yet. <b>The app is completely safe.</b> Reading the Quran works fully offline; the internet is used only to check for new versions, and you can switch that off. There are no ads or analytics.') ?>
-          <?= tx('p', 'যা করবেন:', 'What to do:', 'class="protect-sub"') ?>
-          <ol>
-            <?= tx('li', 'ডাউনলোডের সময় ব্রাউজার (যেমন Chrome) সতর্ক করলে <b>Download anyway</b> বা <b>Keep</b> চাপুন।', 'If your browser (such as Chrome) warns you while downloading, tap <b>Download anyway</b> or <b>Keep</b>.') ?>
-            <?= tx('li', 'ইনস্টলের সময় অ্যান্ড্রয়েড <b>Install unknown apps</b> চাইলে <b>Settings</b> চেপে আপনার ব্রাউজার বা ফাইল অ্যাপের জন্য <b>Allow from this source</b> চালু করুন, তারপর ফিরে আসুন।', 'When Android asks for <b>Install unknown apps</b>, tap <b>Settings</b>, turn on <b>Allow from this source</b> for your browser or file manager, then go back.') ?>
-            <?= tx('li', 'Play Protect-এর বার্তায় <b>More details</b> (বিস্তারিত) চাপুন।', 'On the Play Protect message, tap <b>More details</b>.') ?>
-            <?= tx('li', 'এরপর <b>Install anyway</b> (তবুও ইনস্টল করুন) চাপুন। এরপর <b>Open</b>।', 'Then tap <b>Install anyway</b>, and then <b>Open</b>.') ?>
+          <?= tx('h4', 'Play Protect-এর বার্তা দেখলে ভয় পাবেন না', 'Seeing a Play Protect message? Don’t worry') ?>
+          <?= tx('p', 'Play Protect চালু থাকলে ফোনে নিচের মতো একটি স্ক্রিন আসতে পারে, কারণ গুগল এই অ্যাপটি আগে দেখেনি। প্লে স্টোরের বাইরে থেকে ইনস্টল করা যেকোনো অ্যাপেই এটা স্বাভাবিক। <b>অ্যাপটি সম্পূর্ণ নিরাপদ।</b>', 'If Play Protect is on, your phone may show a screen like the one below, because Google hasn’t seen this app before. That’s normal for any app installed from outside the Play Store. <b>The app is completely safe.</b>') ?>
+
+          <figure class="pp-figure">
+            <div class="pp-dialog" lang="en" dir="ltr" role="img" aria-label="Illustration of the Google Play Protect screen “App scan recommended” for Hafezi Quran, with the buttons Install without scanning, Scan app and Don’t install app.">
+              <div class="pp-brand">
+                <svg class="pp-shield" viewBox="0 0 48 48" aria-hidden="true"><path fill="#8ab4f8" d="M24 3 6 9.5v12.2c0 11.2 7.6 21.6 18 24.3 10.4-2.7 18-13.1 18-24.3V9.5L24 3z"/><path fill="#1f1f1f" d="M19.5 14.5v19L34 24z"/></svg>
+                <span>Google Play Protect</span>
+              </div>
+              <p class="pp-title">App scan recommended</p>
+              <div class="pp-app"><img src="assets/icon.svg" width="40" height="40" alt=""><span>Hafezi Quran</span></div>
+              <p class="pp-body">Play Protect hasn’t seen this app before. To protect your device and data, send this app to Google for a security scan.</p>
+              <p class="pp-body">The scan may take a little while. You’ll see results on this screen. <u>How Play Protect works</u></p>
+              <div class="pp-actions">
+                <span class="pp-text-btn">Install without scanning</span>
+                <span class="pp-pills"><span class="pp-pill">Scan app</span><span class="pp-pill">Don’t install app</span></span>
+              </div>
+            </div>
+            <?= tx('figcaption', 'ফোনের স্ক্রিনের একটি নমুনা — আপনার ফোনে ঠিক এভাবেই দেখাবে।', 'An illustration of the phone’s screen — this is what you’ll see.') ?>
+          </figure>
+
+          <?= tx('p', 'দুটি উপায়ের যেকোনোটি বেছে নিন:', 'Choose either of these two ways:', 'class="protect-sub"') ?>
+          <ol class="pp-options">
+            <?= tx('li', '<b>“Scan app”</b> চাপুন — গুগল অ্যাপটি যাচাই করে দেখবে। এটি নিরাপদ, তবে ঐচ্ছিক। ফলাফল আসা পর্যন্ত অপেক্ষা করুন, তারপর ইনস্টল করুন।', 'Tap <b>“Scan app”</b> to have Google check the app. This is safe, but optional. Wait for the result, then install.') ?>
+            <?= tx('li', '<b>“Install without scanning”</b> চাপুন, তারপর ফিঙ্গারপ্রিন্ট বা স্ক্রিন লক দিয়ে নিশ্চিত করুন।', 'Tap <b>“Install without scanning”</b>, then confirm with your fingerprint or screen lock.') ?>
           </ol>
-          <?= tx('p', 'যদি “Send app for scanning?” জিজ্ঞেস করে, <b>Don’t send</b> চাপলেও কোনো ক্ষতি নেই।', 'If it asks “Send app for scanning?”, tapping <b>Don’t send</b> is fine.', 'class="note"') ?>
+          <?= tx('p', 'দুইভাবেই নিরাপদ। শুধু <b>“Don’t install app”</b> চাপবেন না — তাহলে অ্যাপটি ইনস্টল হবে না।', 'Either way is safe. Just don’t tap <b>“Don’t install app”</b> — that would cancel the installation.', 'class="pp-safe"') ?>
+
+          <details class="pp-older">
+            <?= tx('summary', 'অন্য রকম সতর্কবার্তা দেখলে (পুরোনো ফোন)', 'If you see a different warning (older phones)') ?>
+            <?= tx('p', 'কিছু ফোনে Play Protect “harmful app”, “unsafe app blocked” বা “app not recognised / not scanned” লেখা বার্তা দেখায়। এটাও গুগলের সাধারণ সতর্কতা। তখন:', 'Some phones show a Play Protect message saying “harmful app”, “unsafe app blocked” or “app not recognised / not scanned”. This is also Google’s generic warning. Then:') ?>
+            <ol>
+              <?= tx('li', 'ডাউনলোডের সময় ব্রাউজার (যেমন Chrome) সতর্ক করলে <b>Download anyway</b> বা <b>Keep</b> চাপুন।', 'If your browser (such as Chrome) warns you while downloading, tap <b>Download anyway</b> or <b>Keep</b>.') ?>
+              <?= tx('li', 'অ্যান্ড্রয়েড <b>Install unknown apps</b> চাইলে <b>Settings</b> চেপে আপনার ব্রাউজার বা ফাইল অ্যাপের জন্য <b>Allow from this source</b> চালু করুন, তারপর ফিরে আসুন।', 'When Android asks for <b>Install unknown apps</b>, tap <b>Settings</b>, turn on <b>Allow from this source</b> for your browser or file manager, then go back.') ?>
+              <?= tx('li', 'Play Protect-এর বার্তায় <b>More details</b> (বিস্তারিত) চাপুন, তারপর <b>Install anyway</b> (তবুও ইনস্টল করুন)। এরপর <b>Open</b>।', 'On the Play Protect message, tap <b>More details</b>, then <b>Install anyway</b>. Then <b>Open</b>.') ?>
+            </ol>
+          </details>
         </aside>
         <?= tx('p', 'আগের বেটা ইনস্টল করা থাকলে নতুনটি তার উপরেই বসে যাবে; শেষ পড়া পৃষ্ঠা, বুকমার্ক ও সেটিংস থেকে যাবে।', 'If an earlier beta is installed, the new one installs over it; your last page, bookmarks and settings are kept.', 'class="note"') ?>
       </div>
