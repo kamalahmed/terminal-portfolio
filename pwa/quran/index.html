@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1c9450">
+  <meta name="description" content="Noorani Hafezi Quran Sharif (Emdadia) — 15-line IndoPak reader. Pages 2–611, offline PWA.">
+  <title>Hafezi Quran</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Hafezi Quran">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <script type="module" crossorigin src="/pwa/quran/assets/index-RJUFwyLT.js"></script>
+  <link rel="stylesheet" crossorigin href="/pwa/quran/assets/index-BrbbT96p.css">
+</head>
+<body>
+  <div id="app">
+    <main>
+      <section id="v-home" class="view on"></section>
+      <section id="v-read" class="view"></section>
+      <section id="v-bookmarks" class="view"></section>
+      <section id="v-stats" class="view"></section>
+      <section id="v-settings" class="view"></section>
+    </main>
+    <nav id="tabs">
+      <button data-v="home" class="on"><svg viewBox="0 0 24 24"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-5v-6H10v6H5a1 1 0 0 1-1-1z"/></svg><span>Home</span></button>
+      <button data-v="bookmarks"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg><span>Bookmarks</span></button>
+      <button data-v="stats"><svg viewBox="0 0 24 24"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg><span>Stats</span></button>
+      <button data-v="settings"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg><span>Settings</span></button>
+    </nav>
+  </div>
+
+  <div id="boot"><div class="bootbox">
+    <div class="bootar">القرآن الكريم</div>
+    <div class="bootname">Hafezi Quran</div>
+    <div class="bootbar"><i></i></div>
+    <p id="bootmsg">Loading…</p>
+  </div></div>
+  <div id="onboard" class="hidden"></div>
+
+</body>
+</html>

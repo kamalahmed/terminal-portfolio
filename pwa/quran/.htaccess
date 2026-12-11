@@ -1,0 +1,34 @@
+# Hafezi Quran PWA at /pwa/quran/
+Options -Indexes
+DirectoryIndex index.html
+
+# SPA-ish: existing files first; otherwise index.html for navigations under this folder
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /pwa/quran/
+  RewriteRule ^index\.html$ - [L]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule . index.html [L]
+</IfModule>
+
+<IfModule mod_mime.c>
+  AddType application/manifest+json .webmanifest
+  AddType font/ttf .ttf
+  AddType font/woff2 .woff2
+  AddType application/json .json
+  AddType text/tab-separated-values .tsv
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  <FilesMatch "\.(ttf|woff2|png|svg|webp|jpg)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+  <FilesMatch "\.(css|js)$">
+    Header set Cache-Control "public, max-age=604800"
+  </FilesMatch>
+  <FilesMatch "sw\.js$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>
