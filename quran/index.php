@@ -232,6 +232,19 @@ $js  = 'assets/site.js?v=' . filemtime(__DIR__ . '/assets/site.js');
   </div>
 </section>
 
+<section class="section" id="page-numbers">
+  <div class="intro">
+    <div><?= tx('p', 'সংস্করণ ০.৫.৪-এ নতুন', 'New in version 0.5.4', 'class="eyebrow new"') ?><?= tx('h2', 'পৃষ্ঠা ও পারা,<br>ছাপা বইয়ের মতো।', 'Page and para,<br>as in the printed book.') ?></div>
+    <?= tx('p', 'প্রতিটি পৃষ্ঠায় এখন ছাপা হাফেজি কুরআনের মতো বইয়ের পৃষ্ঠা নম্বর আর পারার ভেতরে তার স্থান দেখা যায়: যেমন <b>১৩৩ (৭:১১)</b> মানে পৃষ্ঠা ১৩৩, ৭ পারার ১১তম পৃষ্ঠা।', 'Every page now shows its book page number and its place in the para (juz), as the printed Hafezi Quran numbers it: for example <b>133 (7:11)</b> is page 133, the 11th page of para 7.') ?>
+  </div>
+  <ul class="tips">
+    <?= tx('li', 'পারার পৃষ্ঠা নম্বর নিচের বাইরের কোণে ছোট <b>صفحہ</b> ডিম্বাকারেও দেখানো হয়।', 'The page of the para is also shown in a small <b>صفحہ</b> oval at the outer bottom corner.') ?>
+    <?= tx('li', 'প্রতিটি পারার প্রথম পৃষ্ঠা আলাদা করে চোখে পড়ে: সোনালি রেখাসহ সবুজ ফ্রেম, কোণে নকশা, আর ওপরে পারার নম্বর ও নামসহ <b>পারা</b> লেবেল।', 'The first page of every para stands out: a green frame with a gold line, rosettes on the corners, and a label at the top with the para number and name.') ?>
+    <?= tx('li', '<b>Numbering language</b> (Settings → Page and Juz numbers): নম্বর বাংলায় (শুরুতে এটিই, পারা লেখাসহ), ইংরেজিতে (Juz) বা আরবিতে (الجزء)।', '<b>Numbering language</b> (Settings → Page and Juz numbers): show the numbers in Bangla (the default, with পারা), English (Juz) or Arabic (الجزء).') ?>
+    <?= tx('li', 'ছাপা বইয়ের মতোই ১ম পারা গোনা শুরু হয় পৃষ্ঠা ৩ থেকে। কুরআনের মূল পাঠ একটুও বদলানো হয়নি।', 'As in the printed book, para 1 is counted from page 3. The Quran text itself is unchanged.') ?>
+  </ul>
+</section>
+
 <section class="section" id="updates">
   <div class="intro">
     <div><?= tx('p', 'সংস্করণ ০.৫-এ নতুন', 'New in version 0.5', 'class="eyebrow new"') ?><?= tx('h2', 'নতুন সংস্করণ এলে<br>অ্যাপই জানাবে।', 'When there’s a new version,<br>the app tells you.') ?></div>
@@ -317,7 +330,7 @@ $js  = 'assets/site.js?v=' . filemtime(__DIR__ . '/assets/site.js');
             </ol>
           </details>
         </aside>
-        <?= tx('p', 'আগের বেটা ইনস্টল করা থাকলে নতুনটি তার উপরেই বসে যাবে; শেষ পড়া পৃষ্ঠা, বুকমার্ক ও সেটিংস থেকে যাবে। <b>একবারের জন্য ব্যতিক্রম:</b> 0.5.3 সংস্করণের অ্যাপ আইডি নতুন, তাই 0.5.2 বা তার আগের কপি থাকলে 0.5.3 আলাদা অ্যাপ হিসেবে ইনস্টল হবে, আর আগের বুকমার্ক পুরোনো কপিতেই থাকবে। নতুনটি ঠিকমতো চললে পুরোনোটি মুছে ফেলতে পারেন। এরপরের সংস্করণগুলো আবার আগের মতো উপরেই বসবে।', 'If an earlier beta is installed, the new one installs over it; your last page, bookmarks and settings are kept. <b>One-time exception:</b> version 0.5.3 has a new app ID, so if you have 0.5.2 or older, 0.5.3 installs as a separate app and your earlier bookmarks stay in the old copy. Once the new one works, you can uninstall the old one. Later versions install over 0.5.3 as usual.', 'class="note"') ?>
+        <?= tx('p', 'আগের বেটা ইনস্টল করা থাকলে নতুনটি তার উপরেই বসে যাবে; শেষ পড়া পৃষ্ঠা, বুকমার্ক ও সেটিংস থেকে যাবে। <b>একবারের জন্য ব্যতিক্রম:</b> 0.5.3 থেকে অ্যাপ আইডি নতুন, তাই 0.5.2 বা তার আগের কপি থাকলে নতুন সংস্করণ আলাদা অ্যাপ হিসেবে ইনস্টল হবে, আর আগের বুকমার্ক পুরোনো কপিতেই থাকবে। নতুনটি ঠিকমতো চললে পুরোনোটি মুছে ফেলতে পারেন। 0.5.3 থাকলে 0.5.4 আগের মতো উপরেই বসবে।', 'If an earlier beta is installed, the new one installs over it; your last page, bookmarks and settings are kept. <b>One-time exception:</b> since version 0.5.3 the app has a new app ID, so if you have 0.5.2 or older, the new version installs as a separate app and your earlier bookmarks stay in the old copy. Once the new one works, you can uninstall the old one. If you have 0.5.3, version 0.5.4 installs over it as usual.', 'class="note"') ?>
       </div>
     </div>
     <div class="availability" id="dl-card">
@@ -353,7 +366,7 @@ $js  = 'assets/site.js?v=' . filemtime(__DIR__ . '/assets/site.js');
       <details><?= tx('summary', 'শুধু ফোল্ড ফোনে চলে?', 'Is it only for foldables?') ?><?= tx('p', 'না। অ্যান্ড্রয়েড ৮.০ বা নতুন যেকোনো ফোন ও ট্যাবলেটে চলে। ফোল্ড ও ট্যাবলেটে দুই পাতা, সাধারণ ফোনে এক পাতা দেখায়।', 'No. It runs on any phone or tablet with Android 8.0 or newer. Foldables and tablets show two pages; ordinary phones show one.') ?></details>
       <details><?= tx('summary', 'আইফোনে পাওয়া যাবে?', 'Is there an iPhone version?') ?><?= tx('p', 'আপাতত শুধু অ্যান্ড্রয়েডের জন্য।', 'For now it’s Android only.') ?></details>
       <details><?= tx('summary', 'গুগল প্লে স্টোরে নেই কেন?', 'Why isn’t it on Google Play?') ?><?= tx('p', 'অ্যাপটি এখনো বেটা পরীক্ষায় আছে, তাই আপাতত শুধু এই সাইট থেকে দেওয়া হচ্ছে।', 'The app is still in beta testing, so for now it’s offered only from this site.') ?></details>
-      <details><?= tx('summary', 'নতুন সংস্করণ এলে কী করব?', 'What do I do when a new version comes out?') ?><?= tx('p', 'নতুন সংস্করণ এলে অ্যাপ নিজেই হোম স্ক্রিনে জানাবে — <b>Open download page</b> চাপলে এই পাতা খুলবে, এখান থেকে নতুন APK নামিয়ে ইনস্টল করুন। পুরোনোটা মুছতে হবে না; আপনার বুকমার্ক ও সেটিংস থেকে যাবে (শুধু 0.5.2 থেকে 0.5.3-এ যাওয়ার সময় একবার আলাদা অ্যাপ হিসেবে ইনস্টল হয়, ওপরের নোট দেখুন)।', 'When a new version is out, the app tells you on its home screen — tap <b>Open download page</b> to open this page, then download and install the new APK from here. No need to uninstall the old one; your bookmarks and settings are kept (except once, from 0.5.2 to 0.5.3, when it installs as a separate app — see the note above).') ?></details>
+      <details><?= tx('summary', 'নতুন সংস্করণ এলে কী করব?', 'What do I do when a new version comes out?') ?><?= tx('p', 'নতুন সংস্করণ এলে অ্যাপ নিজেই হোম স্ক্রিনে জানাবে — <b>Open download page</b> চাপলে এই পাতা খুলবে, এখান থেকে নতুন APK নামিয়ে ইনস্টল করুন। পুরোনোটা মুছতে হবে না; আপনার বুকমার্ক ও সেটিংস থেকে যাবে (শুধু 0.5.2 বা তার আগের কপি থেকে আসার সময় একবার আলাদা অ্যাপ হিসেবে ইনস্টল হয়, ওপরের নোট দেখুন)।', 'When a new version is out, the app tells you on its home screen — tap <b>Open download page</b> to open this page, then download and install the new APK from here. No need to uninstall the old one; your bookmarks and settings are kept (except once, coming from 0.5.2 or older, when it installs as a separate app — see the note above).') ?></details>
       <details><?= tx('summary', 'ভুল চোখে পড়লে?', 'What if I spot a mistake?') ?><?= tx('p', 'অনুগ্রহ করে পৃষ্ঠা ও লাইন নম্বরসহ ইমেইল করুন: <a href="mailto:kamalacca@gmail.com">kamalacca@gmail.com</a>। সম্ভব হলে স্ক্রিনশট দিন।', 'Please email the page and line number to <a href="mailto:kamalacca@gmail.com">kamalacca@gmail.com</a>, with a screenshot if you can.') ?></details>
     </div>
   </div>
