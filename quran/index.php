@@ -232,6 +232,19 @@ $js  = 'assets/site.js?v=' . filemtime(__DIR__ . '/assets/site.js');
   </div>
 </section>
 
+<section class="section" id="hifz-tools">
+  <div class="intro">
+    <div><?= tx('p', 'সংস্করণ ০.৬.০-এ নতুন', 'New in version 0.6.0', 'class="eyebrow new"') ?><?= tx('h2', 'একা হিফজ ও মুরাজাআর<br>চারটি নতুন টুল।', 'Four Hifz tools<br>for solo memorizers.') ?></div>
+    <?= tx('p', 'রিডারের ওপরের বারের বই আইকন (অথবা <b>More → Hifz tools</b>) থেকে খুলুন। বন্ধ রাখলে সাধারণ তিলাওয়াতের পাতা আগের মতোই পরিষ্কার থাকে। কুরআনের মূল পাঠ একটুও বদলানো হয়নি।', 'Open from the book icon in the reader toolbar (or <b>More → Hifz tools</b>). Normal reading stays completely clean when closed. The Quran text itself is unchanged.') ?>
+  </div>
+  <ul class="tips">
+    <?= tx('li', '<b>Peek / Self-test:</b> প্রতি লাইন ঢেকে রাখুন (<b>First word</b> মোডে প্রথম শব্দ দেখিয়ে বাকিটা ঢাকা, অথবা <b>Hide lines</b>)। যেকোনো লাইনে ট্যাপ করে দেখুন বা ঢাকুন, অথবা <b>Next line</b>, <b>Show all</b> ও <b>Hide all</b> ব্যবহার করুন।', '<b>Peek / Self-test:</b> Cover each line with a paper-matched veil in <b>First word</b> (leaves the first word visible as a prompt) or <b>Hide lines</b> mode. Tap any line to reveal or hide it, or use <b>Next line</b>, <b>Show all</b> and <b>Hide all</b>.') ?>
+    <?= tx('li', '<b>Record &amp; self-review:</b> প্রতিটি পৃষ্ঠার তিলাওয়াত সরাসরি ফোনেই রেকর্ড করে শুনুন (মাইক্রোফোন অনুমতি শুধু Record চাপলেই চাওয়া হয়, রেকর্ডিং শুধু আপনার ফোনেই থাকে)। <b>Peek</b>-এর সাথে একসাথেই কাজ করে — এক ট্যাপে লাইন ঢেকে রেকর্ড করুন, তারপর <b>Unpeek</b> ও <b>Play</b> চেপে নিজের পড়া মিলিয়ে দেখুন।', '<b>Record &amp; self-review:</b> Record your recitation per page on-device (microphone permission is requested only when you tap Record; recordings stay private on your phone). Works directly with <b>Peek</b> — hide lines, record yourself, then tap <b>Unpeek</b> and <b>Play</b> to check your recitation.') ?>
+    <?= tx('li', '<b>Mutashabihat (সদৃশ আয়াত):</b> বর্তমান পৃষ্ঠার যে আয়াতগুলোর সাথে কুরআনের অন্য স্থানের আয়াতের মিল আছে, সেগুলো পাশাপাশি দেখায় — ঠিক কোন শব্দগুলোতে পার্থক্য আছে তা হাইলাইট করে এবং এক ট্যাপে ওই পৃষ্ঠায় যাওয়ার <b>Go to page</b> বাটনসহ।', '<b>Mutashabihat (similar verses):</b> Lists ayahs on the current page that closely resemble verses elsewhere in the Quran, comparing them side by side with the exact differing words highlighted and a one-tap <b>Go to page</b> link.') ?>
+    <?= tx('li', '<b>Pencil marks:</b> Pencil মোডে যেকোনো শব্দ বা লাইনে ট্যাপ করে <b>Harakah / Tajweed</b>, <b>Forgotten / Stuck</b> বা <b>Similar verse</b> দাগ দিন (শোনার সময়ও দাগ দেওয়া যায়), আর <b>Marked pages</b> তালিকা থেকে অনুশীলন করে মুছে ফেলুন।', '<b>Pencil marks:</b> Tap any word or line in Pencil mode to drop a light, erasable underline for <b>Harakah / Tajweed</b>, <b>Forgotten / Stuck</b> or <b>Similar verse</b> slips (even while listening back), plus a <b>Marked pages</b> review list.') ?>
+  </ul>
+</section>
+
 <section class="section" id="page-numbers">
   <div class="intro">
     <div><?= tx('p', 'সংস্করণ ০.৫.৪-এ নতুন', 'New in version 0.5.4', 'class="eyebrow new"') ?><?= tx('h2', 'পৃষ্ঠা ও পারা,<br>ছাপা বইয়ের মতো।', 'Page and para,<br>as in the printed book.') ?></div>
