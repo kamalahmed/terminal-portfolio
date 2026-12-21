@@ -232,6 +232,18 @@ $js  = 'assets/site.js?v=' . filemtime(__DIR__ . '/assets/site.js');
   </div>
 </section>
 
+<section class="section" id="polish-v071">
+  <div class="intro">
+    <div><?= tx('p', 'সংস্করণ ০.৭.১-এ নতুন', 'New in version 0.7.1', 'class="eyebrow new"') ?><?= tx('h2', 'সূরায় পারা নম্বর, উষ্ণ থিম<br>ও সম্পূর্ণ কালো নাইট মোড।', 'Para on every Surah, Warm theme<br>&amp; true-black Night mode.') ?></div>
+    <?= tx('p', 'রিয়েল ডিভাইস পরীক্ষার ফিডব্যাক অনুযায়ী সূরা তালিকায় পারা নম্বর, নতুন উষ্ণ (Warm) থিম, খাঁটি OLED কালো নাইট থিম, ডার্ক মোডের কনট্রাস্ট সংশোধন এবং বাকি বাংলা অনুবাদ সম্পূর্ণ করা হয়েছে।', 'Built from real-device feedback: Para numbers under every Surah, a new cozy Warm sepia theme, a pure OLED true-black Night theme with neutral gray gradients, fixed dark-mode contrast, and complete Bangla translations.') ?>
+  </div>
+  <ul class="tips">
+    <?= tx('li', '<b>প্রতিটি সূরার নিচে পারা নম্বর:</b> সূরা তালিকায় আয়াত ও পৃষ্ঠার সাথে সাথেই প্রতিটি সূরার পারা নম্বর বা রেঞ্জ (যেমন <b>পারা ১</b>, <b>পারা ১–৩</b>) দেখা যাবে।', '<b>Para (Juz) on every Surah:</b> Each Surah row now shows its Para number or range (e.g. <b>Para 1</b>, <b>Para 1–3</b>) right next to Ayah count and page number.') ?>
+    <?= tx('li', '<b>নতুন উষ্ণ (Warm) ও খাঁটি কালো নাইট থিম:</b> লাইট ও ডার্কের মাঝামাঝি চোখের জন্য আরামদায়ক উষ্ণ কাগজের <b>উষ্ণ (Warm)</b> থিম যোগ হয়েছে, আর <b>নাইট (সম্পূর্ণ কালো)</b> থিমে সবুজ আভা বাদ দিয়ে খাঁটি <code>#000000</code> কালো ও হালকা ধূসর গ্রেডিয়েন্ট ব্যবহার করা হয়েছে।', '<b>New Warm &amp; true-black Night themes:</b> A cozy parchment <b>Warm</b> theme sits between Light and Dark, and <b>Night (true black)</b> is now pure OLED <code>#000000</code> with subtle neutral gray gradients and zero green tint.') ?>
+    <?= tx('li', '<b>ডার্ক মোড কনট্রাস্ট ও সম্পূর্ণ বাংলা অনুবাদ:</b> ডার্ক ও নাইট মোডে সেটিংস ও বুকমার্ক ফোল্ডারের নাম স্পষ্ট করা হয়েছে এবং অনুরূপ আয়াত (মুতাশাবিহাত), পিক / ডাবল-ট্যাপ, পেন্সিল চিহ্ন ও রিডার টুলের বাকি ইংরেজি লেখাগুলো বাংলায় অনুবাদ করা হয়েছে।', '<b>Dark contrast &amp; complete Bangla UI:</b> Fixed dark text in Settings headers and Bookmarks folder titles, and translated remaining labels in Similar Verses (Mutashabihat), Peek / Double-tap to reveal, Pencil marks, Recordings, and Reader controls.') ?>
+  </ul>
+</section>
+
 <section class="section" id="modern-ui-v070">
   <div class="intro">
     <div><?= tx('p', 'সংস্করণ ০.৭.০-এ নতুন', 'New in version 0.7.0', 'class="eyebrow new"') ?><?= tx('h2', 'আধুনিক গ্লাস ডিজাইন,<br>সম্পূর্ণ বাংলা ও নতুন পরিসংখ্যান।', 'Modern glass UI,<br>full Bangla &amp; upgraded stats.') ?></div>
