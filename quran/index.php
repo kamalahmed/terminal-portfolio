@@ -232,6 +232,19 @@ $js  = 'assets/site.js?v=' . filemtime(__DIR__ . '/assets/site.js');
   </div>
 </section>
 
+<section class="section" id="modern-ui-v070">
+  <div class="intro">
+    <div><?= tx('p', 'সংস্করণ ০.৭.০-এ নতুন', 'New in version 0.7.0', 'class="eyebrow new"') ?><?= tx('h2', 'আধুনিক গ্লাস ডিজাইন,<br>সম্পূর্ণ বাংলা ও নতুন পরিসংখ্যান।', 'Modern glass UI,<br>full Bangla &amp; upgraded stats.') ?></div>
+    <?= tx('p', 'লাইট ও ডার্ক দুই মোডেই নতুন পরিচ্ছন্ন ডিজাইন, বাংলাদেশের প্রচলিত ১১৪টি সূরার বাংলা নামসহ সম্পূর্ণ বাংলা অ্যাপ ইন্টারফেস, এবং মাসিক-বাৎসরিক পরিসংখ্যান। ছাপা কুরআনের মূল পাঠ একটুও বদলানো হয়নি।', 'A fresh modern Light and midnight-teal Dark glass design, full Bangladeshi Bangla interface with all 114 Bangla Surah names, and upgraded reading statistics. The printed Quran text itself is untouched.') ?>
+  </div>
+  <ul class="tips">
+    <?= tx('li', '<b>আধুনিক লাইট ও ডার্ক গ্লাস ডিজাইন:</b> লাইট মোডে উষ্ণ আইভরি কার্ড ও এমারেল্ড-গোল্ড গ্রেডিয়েন্ট, ডার্ক মোডে গভীর মিডনাইট-টিল গ্লাস কার্ড এবং নিচে ভাসমান গ্লাস পিল নেভিগেশন বার।', '<b>Modern Light &amp; midnight-teal Dark glass UI:</b> Warm ivory cards with emerald-and-gold gradients in Light mode, translucent midnight-teal glass cards in Dark mode, and a floating glass pill bottom navigation bar.') ?>
+    <?= tx('li', '<b>সম্পূর্ণ বাংলা অ্যাপ ও ১১৪টি সূরার বাংলা নাম:</b> সেটিংস → ভাষা ও অঞ্চল থেকে পুরো অ্যাপ <b>বাংলা</b> বা <b>English</b> ভাষায় চালানো যাবে, সাথে বাংলাদেশের প্রচলিত ১১৪টি সূরার বাংলা নাম ও বাংলায় সূরা খোঁজার সুবিধা।', '<b>Full Bangla UI &amp; all 114 Bangla Surah names:</b> Switch the entire app between <b>English</b> and <b>বাংলা</b> in Settings → Language &amp; Region, including all 114 standard Bangladeshi Bangla Surah names and Bangla search.') ?>
+    <?= tx('li', '<b>নতুন হোম কার্ড ও অ্যাডাপ্টিভ সেটিংস:</b> হোম স্ক্রিনের হিরো কার্ডে সূরার নাম ও আয়াত রেঞ্জ স্পষ্টভাবে দেখায়, ফোনে আইফোন-ধাঁচের গ্রুপড সেটিংস এবং বড় বা আনফোল্ড স্ক্রিনে দুই-প্যানেল আইপ্যাড-ধাঁচের স্প্লিট সেটিংস।', '<b>Upgraded Home &amp; adaptive iPhone/iPad Settings:</b> Hero Continue card shows Surah name and ayah range prominently, with inset grouped Settings on phones and a two-pane split layout on unfolded foldables and tablets.') ?>
+    <?= tx('li', '<b>উন্নত রেকর্ডিং সমুহ ও পরিসংখ্যান:</b> রেকর্ডিং কার্ডের ওপরে সূরার নাম, নিচে পৃষ্ঠা/লাইন, ঘড়ি আইকনসহ সময়কাল ও ফাইলের সাইজ; পরিসংখ্যান পাতায় <b>সপ্তাহ · মাস · বছর · ক্যালেন্ডার</b> ভিউ ও উত্তম অভ্যাসের পরামর্শ।', '<b>Surah-first Recordings &amp; rich Statistics:</b> Recordings show Surah name on top with Page/Line below, clock duration and file size; Statistics adds <b>Week · Month · Year · Calendar</b> views plus grounded Habit Suggestions.') ?>
+  </ul>
+</section>
+
 <section class="section" id="hifz-v061">
   <div class="intro">
     <div><?= tx('p', 'সংস্করণ ০.৬.১-এ নতুন', 'New in version 0.6.1', 'class="eyebrow new"') ?><?= tx('h2', 'আরও সহজ হিফজ টুলবার,<br>নিখুঁত মুতাশাবিহাত।', 'Refined Hifz toolbar,<br>sharper similar verses.') ?></div>
