@@ -3,7 +3,7 @@
   "versionCode": 17,
   "versionName": "0.7.2",
   "apk": "https://github.com/kamalahmed/hafezi-quran-releases/releases/download/v0.7.2/hafezi-quran-v0.7.2-beta.apk",
-  "sha256": "18823ca1d07d3771ef8e19cd7f656dc63ab9e630b25adbfe0df1b17d1e7c74fd",
+  "sha256": "583f36bea9270fec98946fdfbb5c29e2f73a8cce0ae50f870e2ec805610d0d42",
   "size": 14533341,
   "notes": {
     "en": "- **Update check fixed:** Settings → Updates → \"Check for updates now\" could show \"Couldn't check. Are you online?\" even with a working connection, because the update file published with v0.7.1 used a different format from the one the app reads. The app now reads that format too, and tries the direct GitHub download link and a copy on kamalahmed.me/quran before the GitHub API, so the check keeps working if one source is slow or blocked.\n- **Download opens the download section:** The \"Open download page\" button now opens https://kamalahmed.me/quran/#download, straight at the download section of the website.\n- **Bangla update messages:** The update settings, status messages, update card and \"What's new\" dialog are now in Bangla when the app language is Bangla.\n- **Cleaner Home top bar:** Removed the extra menu button at the top left of the Home screen; Settings is always available in the bottom navigation bar.\n- The printed Quran text (`hafezi_data.json`) was never changed.",
