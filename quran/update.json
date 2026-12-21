@@ -1,0 +1,12 @@
+{
+  "format": "hafezi-update/1",
+  "versionCode": 17,
+  "versionName": "0.7.2",
+  "apk": "https://github.com/kamalahmed/hafezi-quran-releases/releases/download/v0.7.2/hafezi-quran-v0.7.2-beta.apk",
+  "sha256": "18823ca1d07d3771ef8e19cd7f656dc63ab9e630b25adbfe0df1b17d1e7c74fd",
+  "size": 14533341,
+  "notes": {
+    "en": "- **Update check fixed:** Settings → Updates → \"Check for updates now\" could show \"Couldn't check. Are you online?\" even with a working connection, because the update file published with v0.7.1 used a different format from the one the app reads. The app now reads that format too, and tries the direct GitHub download link and a copy on kamalahmed.me/quran before the GitHub API, so the check keeps working if one source is slow or blocked.\n- **Download opens the download section:** The \"Open download page\" button now opens https://kamalahmed.me/quran/#download, straight at the download section of the website.\n- **Bangla update messages:** The update settings, status messages, update card and \"What's new\" dialog are now in Bangla when the app language is Bangla.\n- **Cleaner Home top bar:** Removed the extra menu button at the top left of the Home screen; Settings is always available in the bottom navigation bar.\n- The printed Quran text (`hafezi_data.json`) was never changed.",
+    "bn": "- **আপডেট চেক ঠিক করা হয়েছে:** ইন্টারনেট সংযোগ ঠিক থাকলেও সেটিংস → আপডেট → \"এখনই আপডেট চেক করুন\" চাপলে \"চেক করা যায়নি\" দেখাত, কারণ v0.7.1-এর সাথে প্রকাশিত আপডেট ফাইলটি অ্যাপ যে ফরম্যাট পড়ে তার থেকে আলাদা ছিল। এখন অ্যাপ সেই ফরম্যাটও পড়তে পারে, এবং GitHub API-এর আগে সরাসরি GitHub ডাউনলোড লিংক ও kamalahmed.me/quran-এ রাখা একটি কপি দেখে নেয়, তাই কোনো একটি উৎস ধীর বা বন্ধ থাকলেও চেক কাজ করে।\n- **ডাউনলোড বাটনে সরাসরি ডাউনলোড অংশ:** \"ডাউনলোড পৃষ্ঠা খুলুন\" বাটন এখন https://kamalahmed.me/quran/#download খোলে, অর্থাৎ ওয়েবসাইটের ডাউনলোড অংশে সরাসরি নিয়ে যায়।\n- **আপডেটের বার্তা বাংলায়:** অ্যাপের ভাষা বাংলা হলে আপডেট সেটিংস, অবস্থার বার্তা, আপডেট কার্ড ও \"নতুন কী আছে\" ডায়ালগ এখন বাংলায় দেখাবে।\n- **হোম স্ক্রিনের ওপরের বার আরও পরিষ্কার:** হোম স্ক্রিনের ওপরের বাম দিকের বাড়তি মেনু বাটনটি সরানো হয়েছে; সেটিংস সবসময় নিচের নেভিগেশন বারেই পাওয়া যায়।\n- কুরআনের মূল পাঠ্যে কোনো পরিবর্তন করা হয়নি।"
+  }
+}

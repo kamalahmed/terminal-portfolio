@@ -267,3 +267,4 @@ dialog#viewer .close{position:absolute;top:-14px;right:-10px;width:44px;height:4
 .releases-link{margin:14px 0 0;font-size:14.5px;text-align:center;color:var(--ink-2)}
 .releases-link a{display:inline-flex;align-items:center;min-height:36px;color:var(--forest);font-weight:600;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
 .releases-link a:hover{color:var(--ink)}
+#download{scroll-margin-top:16px}

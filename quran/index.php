@@ -232,6 +232,18 @@ $js  = 'assets/site.js?v=' . filemtime(__DIR__ . '/assets/site.js');
   </div>
 </section>
 
+<section class="section" id="update-fix-v072">
+  <div class="intro">
+    <div><?= tx('p', 'সংস্করণ ০.৭.২-এ নতুন', 'New in version 0.7.2', 'class="eyebrow new"') ?><?= tx('h2', 'আপডেট চেক ঠিক করা,<br>সরাসরি ডাউনলোড অংশ।', 'Update check fixed,<br>straight to the download.') ?></div>
+    <?= tx('p', 'অ্যাপের ভেতরের আপডেট চেক আবার ঠিকমতো কাজ করে, "ডাউনলোড পৃষ্ঠা খুলুন" বাটন সরাসরি এই পাতার ডাউনলোড অংশে নিয়ে যায়, আর আপডেটের বার্তাগুলো বাংলায় দেখায়।', 'The in-app update check works again, the "Open download page" button goes straight to the download section of this page, and the update messages are shown in Bangla.') ?>
+  </div>
+  <ul class="tips">
+    <?= tx('li', '<b>আপডেট চেক ঠিক করা হয়েছে:</b> ইন্টারনেট ঠিক থাকলেও "এখনই আপডেট চেক করুন" চাপলে "চেক করা যায়নি" দেখানোর সমস্যাটি সমাধান করা হয়েছে। এখন অ্যাপ একাধিক উৎস থেকে আপডেটের তথ্য দেখে, তাই একটি উৎস ধীর বা বন্ধ থাকলেও চেক কাজ করে।', '<b>Update check fixed:</b> Solved the problem where "Check for updates now" showed "Couldn\'t check. Are you online?" even with a working connection. The app now looks for update information in more than one place, so the check still works if one source is slow or blocked.') ?>
+    <?= tx('li', '<b>ডাউনলোড বাটনে সরাসরি ডাউনলোড অংশ:</b> নতুন সংস্করণের বার্তায় "ডাউনলোড পৃষ্ঠা খুলুন" চাপলে ব্রাউজার এই পাতার ডাউনলোড অংশেই খুলবে।', '<b>Download button opens the download section:</b> Tapping "Open download page" on the new-version message opens this page right at its download section.') ?>
+    <?= tx('li', '<b>বাংলায় আপডেটের বার্তা ও পরিষ্কার হোম স্ক্রিন:</b> অ্যাপের ভাষা বাংলা হলে আপডেট সেটিংস ও বার্তাগুলো বাংলায় দেখাবে। হোম স্ক্রিনের ওপরের বাম দিকের বাড়তি মেনু বাটনটি সরানো হয়েছে, কারণ সেটিংস নিচের নেভিগেশন বারেই আছে।', '<b>Bangla update messages &amp; a cleaner Home screen:</b> When the app language is Bangla, the update settings and messages are shown in Bangla. The extra menu button at the top left of the Home screen is removed, since Settings is already in the bottom navigation bar.') ?>
+  </ul>
+</section>
+
 <section class="section" id="polish-v071">
   <div class="intro">
     <div><?= tx('p', 'সংস্করণ ০.৭.১-এ নতুন', 'New in version 0.7.1', 'class="eyebrow new"') ?><?= tx('h2', 'সূরায় পারা নম্বর, উষ্ণ থিম<br>ও সম্পূর্ণ কালো নাইট মোড।', 'Para on every Surah, Warm theme<br>&amp; true-black Night mode.') ?></div>
