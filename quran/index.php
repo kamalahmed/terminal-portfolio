@@ -232,6 +232,19 @@ $js  = 'assets/site.js?v=' . filemtime(__DIR__ . '/assets/site.js');
   </div>
 </section>
 
+<section class="section" id="hifz-v061">
+  <div class="intro">
+    <div><?= tx('p', 'সংস্করণ ০.৬.১-এ নতুন', 'New in version 0.6.1', 'class="eyebrow new"') ?><?= tx('h2', 'আরও সহজ হিফজ টুলবার,<br>নিখুঁত মুতাশাবিহাত।', 'Refined Hifz toolbar,<br>sharper similar verses.') ?></div>
+    <?= tx('p', 'সিঙ্গেল-স্ক্রিন ফোন ও দুই-পাতার ফোল্ডেবল ভিউ—দুই জায়গাতেই একা হিফজ ও মুরাজাআ আরও স্বাচ্ছন্দ্যময় করতে নতুন আপডেট। কুরআনের মূল পাঠ একটুও বদলানো হয়নি।', 'Thoughtful refinements for solo memorization on both single-screen phones and 2-page foldables. The Quran text itself is unchanged.') ?>
+  </div>
+  <ul class="tips">
+    <?= tx('li', '<b>ভাঁজ করা ও সরানো যায় এমন টুলবার:</b> Hifz ডকটি টেনে স্ক্রিনের যেকোনো জায়গায় সরানো বা ছোট পিল আকারে গুটিয়ে রাখা যায়; দুই-পাতার ভিউতে এক ট্যাপে বাম/ডান পাতায় সরিয়ে নেওয়া যায় যাতে নিচের লাইন কখনো ঢেকে না যায়।', '<b>Collapsible &amp; movable toolbar:</b> Drag the Hifz dock anywhere on screen or collapse it into a compact floating pill, plus a one-tap Left/Right flip in 2-page spread mode so line 15 is never covered.') ?>
+    <?= tx('li', '<b>শব্দ চেপে ধরে মেনু ও লাইন রেকর্ডিং:</b> যেকোনো শব্দ চেপে ধরে রাখলে ঠিক এক লাইন নিচেই দ্রুত পেন্সিল মার্ক ও <b>Record this line</b> অপশন খোলে। একাধিক রেকর্ডিং সংরক্ষণ, শোনা ও মুছে ফেলা যায়, আর লাইন-ভিত্তিক রেকর্ডিং রিভিউয়ে লাইনটি ঢাকা থাকে এবং <b>ডাবল-ট্যাপে</b> খোলে।', '<b>Tap-and-hold word menu &amp; multi-take recordings:</b> Hold any word for instant Pencil marks and <b>Record this line</b> (anchored cleanly one line below). Save multiple takes per page or line, review line-linked takes with <b>double-tap to reveal</b>, and browse <b>Bookmarks · Marks · Recordings</b> in one tabbed screen.') ?>
+    <?= tx('li', '<b>বড় করা যায় এমন মুতাশাবিহাত ও ঐচ্ছিক অর্থ:</b> মোবাইলে Similar verses প্যানেল টেনে ৮৫% উচ্চতা পর্যন্ত বড় করা যায়, সাধারণ শব্দের ভুল মিল বাদ দিয়ে ম্যাচিং আরও নিখুঁত করা হয়েছে, এবং Reading সেটিংসে ঐচ্ছিক <b>আয়াতের অর্থ</b> ও <b>শব্দে-শব্দে অর্থ</b> চালু করার সুইচ যোগ হয়েছে।', '<b>Resizable Mutashabihat &amp; optional meanings:</b> Drag the Similar verses panel up to 85% height on mobile, with stricter matching that filters out generic formulaic overlaps, plus optional Reading settings toggles for verse and word-by-word meanings.') ?>
+    <?= tx('li', '<b>নতুন আইকন, সেটিংস সুইচ ও ফোল্ডেবল ফিক্স:</b> ওপরের বারে নতুন খোলা কিতাবের আইকন, Reading সেটিংসে Hifz tools চালু/বন্ধ করার সুইচ, আর ফোল্ড/আনফোল্ডের পর পারা বা সূরায় জাম্প করলে আগের পাতা আটকে থাকার সমস্যাটি সমাধান করা হয়েছে।', '<b>New open-book icon, settings switch &amp; foldable fix:</b> Replaced the top toolbar icon with a clean open-book silhouette, added a Hifz tools on/off toggle in Reading settings, and fixed an intermittent page-jump desync after folding/unfolding.') ?>
+  </ul>
+</section>
+
 <section class="section" id="hifz-tools">
   <div class="intro">
     <div><?= tx('p', 'সংস্করণ ০.৬.০-এ নতুন', 'New in version 0.6.0', 'class="eyebrow new"') ?><?= tx('h2', 'একা হিফজ ও মুরাজাআর<br>চারটি নতুন টুল।', 'Four Hifz tools<br>for solo memorizers.') ?></div>
