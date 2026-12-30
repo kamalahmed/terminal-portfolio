@@ -232,6 +232,19 @@ $js  = 'assets/site.js?v=' . filemtime(__DIR__ . '/assets/site.js');
   </div>
 </section>
 
+<section class="section" id="hifz-v081">
+  <div class="intro">
+    <div><?= tx('p', 'সংস্করণ ০.৮.১-এ নতুন', 'New in version 0.8.1', 'class="eyebrow new"') ?><?= tx('h2', 'প্রতিদিনের হিফজ পরিকল্পনা,<br>শুনুন ও পুনরাবৃত্তি করুন।', 'A daily Hifz plan,<br>listen and repeat.') ?></div>
+    <?= tx('p', 'একা হিফজ করার জন্য প্রতিদিনের পরিকল্পনা, অগ্রগতির মানচিত্র, ভুলের হিসাব ও নিজে পরীক্ষার সুবিধা, সঙ্গে তেলাওয়াত শোনা এবং ব্যাকআপ সংরক্ষণ।', 'A daily plan, progress map, mistake tracker and self-tests to help you memorize on your own, plus recitation audio and backups.') ?>
+  </div>
+  <ul class="tips">
+    <?= tx('li', '<b>প্রতিদিনের হিফজ পরিকল্পনা:</b> লক্ষ্য ও তারিখ ঠিক করুন। সূরা, পারা ও পৃষ্ঠার হিসাব দেখুন এবং ৬১০টি পৃষ্ঠার অগ্রগতির মানচিত্র ব্যবহার করুন।', '<b>Daily Hifz plan:</b> Set a goal and a date. See your Surah, Para and page counts and use the 610-page progress map.') ?>
+    <?= tx('li', '<b>শুনুন ও পুনরাবৃত্তি করুন:</b> চারজন ক্বারীর একজনের কণ্ঠে আয়াত, লাইন বা পৃষ্ঠা শুনুন। তেলাওয়াতের অডিও: Quran Foundation, EveryAyah থেকে।', '<b>Listen and repeat:</b> Hear an ayah, a line or a page from one of four reciters. Recitation audio: Quran Foundation, from EveryAyah.') ?>
+    <?= tx('li', '<b>ভুলের হিসাব ও নিজে পরীক্ষা:</b> দুর্বল জায়গা চিহ্নিত করুন, আড়াল মোডে অনুশীলন করুন এবং দৈনিক রিমাইন্ডার চালু করুন।', '<b>Mistake tracker and self-tests:</b> Mark weak spots, practice with Fade mode and set daily reminders.') ?>
+    <?= tx('li', '<b>ব্যাকআপ ও সহায়িকা:</b> একটি ফাইলে আপনার তথ্য সংরক্ষণ ও ফিরিয়ে আনুন। সেটিংসে সহায়িকা ও কৃতজ্ঞতা স্বীকার পাতা পাবেন, আর নতুন সংস্করণ এলে নোটিফিকেশন পাবেন।', '<b>Backup and Help:</b> Save and restore your data as one file. Find Help and Credits in Settings, and get a notification when a new version is available.') ?>
+  </ul>
+</section>
+
 <section class="section" id="update-fix-v072">
   <div class="intro">
     <div><?= tx('p', 'সংস্করণ ০.৭.২-এ নতুন', 'New in version 0.7.2', 'class="eyebrow new"') ?><?= tx('h2', 'আপডেট চেক ঠিক করা,<br>সরাসরি ডাউনলোড অংশ।', 'Update check fixed,<br>straight to the download.') ?></div>
