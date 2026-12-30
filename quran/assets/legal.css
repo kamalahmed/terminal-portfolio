@@ -1,0 +1,33 @@
+/* Hafezi Quran privacy and terms */
+.legal{width:min(860px,calc(100% - 64px));margin:36px auto 56px}
+.legal article{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:40px 48px;overflow-wrap:anywhere}
+.legal h1{font-size:clamp(34px,4.5vw,56px);margin:0 0 10px;line-height:1.25}
+html[lang=en] .legal h1{line-height:1.05}
+.legal .legal-sub{color:var(--ink-2);margin-bottom:16px}
+.legal-date{display:inline-block;background:var(--wash);color:var(--ink);padding:6px 12px;border-radius:10px;font-size:16px}
+.legal h2{font-size:28px;line-height:1.35;margin:42px 0 14px;padding-top:24px;border-top:1px solid var(--line);color:var(--forest-d)}
+.legal h3{font-size:20px;line-height:1.45;margin:28px 0 10px}
+.legal ul{padding-left:1.3em;margin:0 0 18px}
+.legal li{margin:0 0 10px}
+.legal code{font-size:.88em;overflow-wrap:anywhere}
+.legal-switch{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:18px}
+.legal-switch a{display:inline-flex;align-items:center;min-height:44px;padding:6px 20px;border:1.5px solid var(--forest);border-radius:999px;text-decoration:none;color:var(--forest);background:var(--card);font-weight:600}
+.legal-switch a[aria-current=true]{background:var(--forest);color:#fffdf8}
+.legal-note{color:var(--ink-2);font-size:15px;margin:20px 0 0}
+.legal article+article{margin-top:28px}
+.legal article[hidden]{display:none}
+footer.footer a{display:inline-flex;align-items:center}
+@media(max-width:860px){.legal{width:calc(100% - 36px)}}
+@media(max-width:520px){.legal{width:calc(100% - 24px);margin:20px auto 32px}.legal article{padding:22px 18px;border-radius:16px}.legal h2{font-size:24px;margin-top:32px}}
+
+.legal-js [data-l]{display:none}
+html.legal-js[lang=bn] [data-l=bn]:not(.brand span),html.legal-js[lang=en] [data-l=en]:not(.brand span){display:inline}
+html.legal-js[lang=bn] .brand span[data-l=bn],html.legal-js[lang=en] .brand span[data-l=en]{display:flex}
+html:not(.legal-js) .brand span[data-l=en]{display:none}
+.nav .links a.legal-home{display:inline-flex}
+@media(max-width:520px){.nav{gap:10px}.nav .links a.legal-home[href$="/quran/"]{display:none}}
+@media(max-width:520px){
+ .nav{flex-wrap:wrap;gap:8px;padding:14px 0}
+ .nav .brand{flex:1 1 auto}
+ .nav .links a.legal-home{white-space:nowrap;font-size:14px;gap:4px}
+}

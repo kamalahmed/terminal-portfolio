@@ -438,7 +438,7 @@ $js  = 'assets/site.js?v=' . filemtime(__DIR__ . '/assets/site.js');
 
 <footer class="footer">
   <span><?= tx('span', 'নূরানী হাফেজী কুরআন · তৈরি করেছেন', 'Hafezi Quran · Made by') ?> <a href="https://kamalahmed.me/"><?= tx('span', 'কামাল আহমেদ', 'Kamal Ahmed') ?></a></span>
-  <div class="footer-links"><?= tx('a', 'ডাউনলোড', 'Download', 'href="#download"') ?><?= tx('a', 'রিংক্যাল', 'RingCal', 'href="https://kamalahmed.me/ringcal/"') ?><?= tx('a', 'ইমেইল', 'Email', 'href="mailto:kamalacca@gmail.com"') ?></div>
+  <div class="footer-links"><?= tx('a', 'ডাউনলোড', 'Download', 'href="#download"') ?><?= tx('a', 'রিংক্যাল', 'RingCal', 'href="https://kamalahmed.me/ringcal/"') ?><?= tx('a', 'ইমেইল', 'Email', 'href="mailto:kamalacca@gmail.com"') ?><?= tx('a', 'গোপনীয়তা নীতি', 'Privacy Policy', 'href="/quran/privacy/"') ?><?= tx('a', 'ব্যবহারের শর্তাবলি', 'Terms of Use', 'href="/quran/terms/"') ?></div>
 </footer>
 </div>
 
