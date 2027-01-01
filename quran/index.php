@@ -232,6 +232,25 @@ $js  = 'assets/site.js?v=' . filemtime(__DIR__ . '/assets/site.js');
   </div>
 </section>
 
+<section class="section" id="hifz-v082">
+  <div class="intro">
+    <div><?= tx('p', 'সংস্করণ ০.৮.২-এ নতুন', 'New in version 0.8.2', 'class="eyebrow new"') ?><?= tx('h2', 'আরও সহজে পড়া,<br>একটানা রেকর্ডিং।', 'Easier reading,<br>continuous recording.') ?></div>
+    <?= tx('p', 'পড়া পৃষ্ঠা চিহ্নিত করুন, ভাসমান টুলস ব্যবহার করুন এবং পৃষ্ঠা পরিবর্তন করলেও রেকর্ডিং চালিয়ে যান।', 'Mark pages as read, use the floating tools and keep recording as you turn pages.') ?>
+  </div>
+  <ul class="tips">
+    <?= tx('li', '<b>পড়া হয়েছে চিহ্ন ও পৃষ্ঠা গণনা:</b> পৃষ্ঠার নিচের টিক চিহ্নে চাপ দিয়ে আজকের জন্য পৃষ্ঠাটি পড়া হয়েছে বলে চিহ্নিত করুন; আবার চাপ দিলে চিহ্ন উঠে যাবে। সেটিংস → পৃষ্ঠা গণনা থেকে স্বয়ংক্রিয়, নিজে চিহ্ন দিয়ে বা দুটোই বেছে নিন। সেটিংস থেকে বোতামটি লুকানো যায়।', '<b>Mark as read and Count pages:</b> Tap the check button below a page to mark it as read for today, or tap again to undo. Choose Automatic, Manual or Both under Settings → Count pages. You can hide the button in Settings.') ?>
+    <?= tx('li', '<b>ভাসমান টুলস বোতাম:</b> পৃষ্ঠার পাশের সরানো যায় এমন বোতাম থেকে পড়ার সেটিংস, হিফজ টুলস ও অন্যান্য অপশন খুলুন। এটিকে ছোট করে পাশে রাখতে পারেন অথবা সেটিংস থেকে বন্ধ করতে পারেন।', '<b>Floating tools button:</b> A draggable button on the edge of the page opens reading settings, Hifz tools and other reader options. Collapse it to a thin tab or turn it off in Settings.') ?>
+    <?= tx('li', '<b>বার লুকানো এখন সহজ:</b> পড়ার সময় উপরের ও নিচের বার দেখা গেলে পৃষ্ঠার যেকোনো জায়গায় চাপ দিলে সেগুলো লুকাবে। কয়েক সেকেন্ড পরে নিজে থেকেই অথবা ব্যাক চাপলেও লুকাবে।', '<b>Easier to hide the bars:</b> While the reader bars are showing, tap anywhere on the page to hide them. They also hide after a few seconds, or when you press Back.') ?>
+    <?= tx('li', '<b>বড় হিফজ বোতাম:</b> হিফজ টুলবারের বোতামগুলো এখন আরও বড় ও চাপতে সহজ। প্যানেলটি পৃষ্ঠার উপর ভেসে থাকে, পৃষ্ঠাকে ছোট করে না।', '<b>Bigger Hifz buttons:</b> The Hifz toolbar has larger, easier-to-tap buttons, and the panel floats over the page without making it smaller.') ?>
+    <?= tx('li', '<b>একটানা রেকর্ডিং:</b> পৃষ্ঠা পরিবর্তন করলেও এখন রেকর্ডিং চলতে থাকে। প্রতিটি রেকর্ডিং একটি ফাইলে সংরক্ষিত হয় এবং শুরু ও শেষের পৃষ্ঠা দেখানো হয়।', '<b>Continuous recording:</b> Recording now continues across page turns. Each take is saved as one file and labelled with the pages where it started and ended.') ?>
+    <?= tx('li', '<b>ফোন ও বড় স্ক্রিনের বিন্যাস:</b> ফোনে ছোট ও গোছানো হোম স্ক্রিন; খোলা ফোল্ডেবল ফোন ও ট্যাবলেটে পাশে নেভিগেশন এবং দুই কলামের বিন্যাস।', '<b>Phone and wide-screen layouts:</b> A compact Home screen on phones, and side navigation with two-column layouts on unfolded foldables and tablets.') ?>
+    <?= tx('li', '<b>ভুলের চিহ্ন প্রদর্শনের সংশোধন:</b> বাদ পড়া, আটকে যাওয়া ও দ্বিধা করা শব্দের নিচেও অন্যান্য শব্দের মতো এখন স্পষ্ট দাগ ও রং দেখা যাবে। আগের সংরক্ষিত চিহ্নগুলোও দেখা যাবে।', '<b>Mistake marks fix:</b> Missed, stumbled and hesitated words now show a clear underline and colour on the page, just like the other word marks. Previously saved marks appear too.') ?>
+    <?= tx('li', '<b>প্রেয়ার অ্যাপের সাথে পড়ার সময় শেয়ার:</b> প্রতিদিনের পড়ার সময় ও পৃষ্ঠার সংখ্যা প্রেয়ার অ্যাপের সাথে শেয়ার করুন। সেটিংস থেকে এটি চালু বা বন্ধ করতে পারবেন।', '<b>Reading time sharing with Prayer app:</b> Share your daily reading time and pages with the Prayer app. Turn this on or off in Settings with &quot;Share reading time with Prayer app&quot;.') ?>
+    <?= tx('li', '<b>কৃতজ্ঞতা স্বীকার:</b> গোপনীয়তা নীতি ও ব্যবহারের শর্তাবলির লিংক যুক্ত হয়েছে।', '<b>Credits:</b> Links to the Privacy Policy and Terms of Use.') ?>
+    <?= tx('li', '<b>তেলাওয়াতের অডিও:</b> অ্যাপ বন্ধ থাকলেও সংরক্ষিত পুরোনো তেলাওয়াতের অডিও এখন নিজে থেকেই মুছে যায়।', '<b>Recitation audio:</b> Old saved recitation audio is now deleted automatically, even when the app is closed.') ?>
+  </ul>
+</section>
+
 <section class="section" id="hifz-v081">
   <div class="intro">
     <div><?= tx('p', 'সংস্করণ ০.৮.১-এ নতুন', 'New in version 0.8.1', 'class="eyebrow new"') ?><?= tx('h2', 'প্রতিদিনের হিফজ পরিকল্পনা,<br>শুনুন ও পুনরাবৃত্তি করুন।', 'A daily Hifz plan,<br>listen and repeat.') ?></div>
